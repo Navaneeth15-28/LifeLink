@@ -1,0 +1,190 @@
+<resources>
+    <string name="app_name">LifeLink</string>
+    <string name="tagline">ರಕ್ತದಾನಿಗಳನ್ನು ಸಂಪರ್ಕಿಸಿ, ಜೀವಗಳನ್ನು ಉಳಿಸಿ</string>
+
+    <!-- Bottom Navigation Titles -->
+    <string name="nav_home">ಮುಖಪುಟ</string>
+    <string name="nav_all_requests">ಎಲ್ಲಾ ವಿನಂತಿಗಳು</string>
+    <string name="nav_my_requests">ನನ್ನ ವಿನಂತಿಗಳು</string>
+    <string name="nav_profile">ಪ್ರೊಫೈಲ್</string>
+
+    <!-- Medical Disclaimer, Privacy & About Strings -->
+    <string name="medical_disclaimer_title">ವೈದ್ಯಕೀಯ ಹಕ್ಕುತ್ಯಾಗ ಮತ್ತು ಗೌಪ್ಯತೆ</string>
+    <string name="medical_disclaimer_body">LifeLink ಕೇವಲ ಜನರನ್ನು ಸಂಪರ್ಕಿಸುತ್ತದೆ. ಇದು ವೈದ್ಯಕೀಯ ತಪಾಸಣೆ, ಸಲಹೆ ಅಥವಾ ಪರಿಶೀಲನೆಯನ್ನು ನೀಡುವುದಿಲ್ಲ.</string>
+    <string name="privacy_phone_email_age">ದಾನಿ ವಿನಂತಿಯನ್ನು ಸ್ವೀಕರಿಸಿದ ನಂತರವೇ ಫೋನ್ ಸಂಖ್ಯೆಗಳನ್ನು ತೋರಿಸಲಾಗುತ್ತದೆ. ಇಮೇಲ್ ಮತ್ತು ವಯಸ್ಸನ್ನು ಇತರ ಬಳಕೆದಾರರಿಗೆ ಎಂದಿಗೂ ತೋರಿಸಲಾಗುವುದಿಲ್ಲ.</string>
+    <string name="privacy_disclaimer_body">ಬಳಕೆದಾರರು ಒಪ್ಪಿದರೆ, ಹತ್ತಿರದ ದಾನಿಗಳನ್ನು ಹುಡುಕಲು ಅಂದಾಜು ಸ್ಥಳವನ್ನು (ಸುಮಾರು 1 ಕಿ.ಮೀ) ಮಾತ್ರ ಸಂಗ್ರಹಿಸಲಾಗುತ್ತದೆ. ನಿಖರ ಸ್ಥಳವನ್ನು ಎಂದಿಗೂ ಸಂಗ್ರಹಿಸಲಾಗುವುದಿಲ್ಲ.</string>
+    <string name="compatibility_whole_blood_note">ತೋರಿಸಿದ ರಕ್ತದ ಹೊಂದಾಣಿಕೆಯು ಸಂಪೂರ್ಣ ರಕ್ತಕ್ಕೆ ಮಾತ್ರ. ವೈದ್ಯರು ಅಥವಾ ರಕ್ತನಿಧಿಯು ಅಂತಿಮ ನಿರ್ಧಾರವನ್ನು ತೆಗೆದುಕೊಳ್ಳುತ್ತಾರೆ.</string>
+    <string name="cooldown_rule_note">ವಿರಾಮ ನಿಯಮ: ರಕ್ತದಾನದ ನಡುವೆ ಪುರುಷ ದಾನಿಗಳು 90 ದಿನಗಳು ಮತ್ತು ಮಹಿಳಾ ದಾನಿಗಳು 120 ದಿನಗಳು ಕಾಯಬೇಕು.</string>
+    <string name="eligibility_final_note">ಸೂಚನೆ: ದಾನಿಯ ಅರ್ಹತೆಯ ಅಂತಿಮ ನಿರ್ಧಾರವು ರಕ್ತನಿಧಿ ಅಥವಾ ಆಸ್ಪತ್ರೆಗೆ ಸೇರಿರುತ್ತದೆ.</string>
+
+    <!-- Share Request Template -->
+    <string name="share_request_template">ತುರ್ತು ರಕ್ತದ ಅವಶ್ಯಕತೆ: %1$s, %2$d ಯೂನಿಟ್(ಗಳು), %3$s. ಆಸ್ಪತ್ರೆ: %4$s, %5$s. ಪ್ರತಿಕ್ರಿಯಿಸಲು LifeLink ಆಪ್ ತೆರೆಯಿರಿ.</string>
+
+    <!-- Donation Badges -->
+    <string name="my_badges_title">ನನ್ನ ಬ್ಯಾಡ್ಜ್‌ಗಳು</string>
+    <string name="donations_count_format">%1$d ದಾನಗಳು</string>
+    <string name="badge_progress_format">%2$s ಅನ್‌ಲಾಕ್ ಮಾಡಲು ಇನ್ನೂ %1$d ದಾನ(ಗಳು) ಬೇಕು</string>
+    <string name="badge_all_unlocked">ನೀವು ಎಲ್ಲಾ ಬ್ಯಾಡ್ಜ್‌ಗಳನ್ನು ಅನ್‌ಲಾಕ್ ಮಾಡಿದ್ದೀರಿ. ಜೀವಗಳನ್ನು ಉಳಿಸಿದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು!</string>
+    <string name="badge_congrats_title">ಹೊಸ ಬ್ಯಾಡ್ಜ್ ಅನ್‌ಲಾಕ್ ಆಗಿದೆ!</string>
+    <string name="badge_congrats_message">ನೀವು \'%1$s\' ಬ್ಯಾಡ್ಜ್ ಗಳಿಸಿದ್ದೀರಿ!</string>
+    <string name="badge_requirement_format">%1$d ದಾನ(ಗಳು) ಅಗತ್ಯವಿದೆ.</string>
+    <string name="badge_status_earned">ಸ್ಥಿತಿ: ಅನ್‌ಲಾಕ್ ಆಗಿದೆ</string>
+    <string name="badge_status_locked">ಸ್ಥಿತಿ: ಲಾಕ್ ಆಗಿದೆ</string>
+    <string name="ok">ಸರಿ</string>
+
+    <!-- Blood Banks & Helplines Directory -->
+    <string name="blood_banks_title">ರಕ್ತನಿಧಿಗಳು ಮತ್ತು ಸಹಾಯವಾಣಿಗಳು</string>
+    <string name="blood_banks_subtitle">ಆಫ್‌ಲೈನ್ ಪಟ್ಟಿ ಮತ್ತು ಅಧಿಕೃತ ಲಭ್ಯತೆ ಪೋರ್ಟಲ್</string>
+    <string name="eraktkosh_title">ಆನ್‌ಲೈನ್ ರಕ್ತ ಲಭ್ಯತೆ (e-RaktKosh)</string>
+    <string name="eraktkosh_subtitle">eraktkosh.in ನಲ್ಲಿ ಸರ್ಕಾರಿ ರಕ್ತದ ದಾಸ್ತಾನು ಪರಿಶೀಲಿಸಿ</string>
+    <string name="eraktkosh_url">https://www.eraktkosh.in</string>
+    <string name="blood_banks_search_hint">ಹೆಸರು, ಪಟ್ಟಣ ಅಥವಾ ಜಿಲ್ಲೆಯ ಮೂಲಕ ಹುಡುಕಿ</string>
+    <string name="blood_banks_disclaimer">ಲಭ್ಯತೆ ಮತ್ತು ಸಂಪರ್ಕ ವಿವರಗಳು ಬದಲಾಗಬಹುದು. ದಯವಿಟ್ಟು ರಕ್ತನಿಧಿಯೊಂದಿಗೆ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.</string>
+    <string name="blood_banks_empty">ಯಾವುದೇ ಮಾಹಿತಿ ಕಂಡುಬಂದಿಲ್ಲ</string>
+    <string name="blood_banks_no_browser">e-RaktKosh ತೆರೆಯಲು ಬ್ರೌಸರ್ ಆಪ್ ಕಂಡುಬಂದಿಲ್ಲ.</string>
+    <string name="donor_empty_contact_bank">ಯಾವುದೇ ದಾನಿಗಳು ಕಂಡುಬಂದಿಲ್ಲ. ರಕ್ತನಿಧಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ</string>
+    <string name="call">ಕರೆ ಮಾಡಿ</string>
+    <string name="directions">ದಿಕ್ಕುಗಳು</string>
+    <string name="filter_all">ಎಲ್ಲಾ</string>
+    <string name="filter_blood_bank">ರಕ್ತನಿಧಿ</string>
+    <string name="filter_hospital">ಆಸ್ಪತ್ರೆ</string>
+    <string name="filter_helpline">ಸಹಾಯವಾಣಿ</string>
+
+    <!-- Email Verification -->
+    <string name="verify_email_title">ನಿಮ್ಮ ಇಮೇಲ್ ಪರಿಶೀಲಿಸಿ</string>
+    <string name="verify_email_body">%1$s ಗೆ ಪರಿಶೀಲನಾ ಲಿಂಕ್ ಕಳುಹಿಸಿದ್ದೇವೆ. ಅದನ್ನು ತೆರೆಯಿರಿ, ನಂತರ ಹಿಂತಿರುಗಿ ಕೆಳಗೆ ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="verify_email_spam_hint">ಇಮೇಲ್ ಕಾಣಿಸದಿದ್ದರೆ ನಿಮ್ಮ ಸ್ಪ್ಯಾಮ್ ಅಥವಾ ಜಂಕ್ ಫೋಲ್ಡರ್ ಪರಿಶೀಲಿಸಿ.</string>
+    <string name="btn_i_have_verified">ನಾನು ಪರಿಶೀಲಿಸಿದ್ದೇನೆ</string>
+    <string name="btn_resend_email">ಇಮೇಲ್ ಮರುಕಳುಹಿಸಿ</string>
+    <string name="btn_resend_cooldown">%1$d ಸೆ.ನಲ್ಲಿ ಮರುಕಳುಹಿಸಿ</string>
+    <string name="btn_logout">ಲಾಗ್ ಔಟ್</string>
+    <string name="verify_not_yet">ಇನ್ನೂ ಪರಿಶೀಲಿಸಲಾಗಿಲ್ಲ. ದಯವಿಟ್ಟು ಮೊದಲು ಇಮೇಲ್‌ನಲ್ಲಿರುವ ಲಿಂಕ್ ಕ್ಲಿಕ್ ಮಾಡಿ.</string>
+    <string name="verify_success">ಇಮೇಲ್ ಪರಿಶೀಲಿಸಲಾಗಿದೆ! LifeLink ಗೆ ಸ್ವಾಗತ.</string>
+    <string name="verify_sent">ಪರಿಶೀಲನಾ ಇಮೇಲ್ ಕಳುಹಿಸಲಾಗಿದೆ. ನಿಮ್ಮ ಇನ್‌ಬಾಕ್ಸ್ ಪರಿಶೀಲಿಸಿ.</string>
+    <string name="verify_required_message">ದಯವಿಟ್ಟು ಮೊದಲು ನಿಮ್ಮ ಇಮೇಲ್ ಪರಿಶೀಲಿಸಿ</string>
+    <string name="verify_now">ಇಮೇಲ್ ಪರಿಶೀಲಿಸಿ</string>
+
+    <!-- Delete Account -->
+    <string name="btn_delete_account">ನನ್ನ ಖಾತೆಯನ್ನು ಅಳಿಸಿ</string>
+    <string name="delete_account_title">ಖಾತೆ ಅಳಿಸಿ</string>
+    <string name="delete_account_confirm_message">ಇದು ನಿಮ್ಮ ಪ್ರೊಫೈಲ್, ದಾನದ ಇತಿಹಾಸ ಮತ್ತು ಖಾಸಗಿ ಸಂಪರ್ಕ ವಿವರಗಳನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸುತ್ತದೆ ಹಾಗೂ ತೆರೆದ ವಿನಂತಿಗಳನ್ನು ರದ್ದುಗೊಳಿಸುತ್ತದೆ. ಇದನ್ನು ಹಿಂಪಡೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ.</string>
+    <string name="delete_account_password_hint">ಖಚಿತಪಡಿಸಲು ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ನಮೂದಿಸಿ</string>
+    <string name="delete_account_password_required">ದಯವಿಟ್ಟು ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ನಮೂದಿಸಿ.</string>
+    <string name="delete_account_btn_confirm">ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಿ</string>
+    <string name="delete_account_success">ನಿಮ್ಮ ಖಾತೆಯನ್ನು ಅಳಿಸಲಾಗಿದೆ.</string>
+    <string name="cancel">ರದ್ದುಮಾಡಿ</string>
+
+    <!-- Offline / Network -->
+    <string name="error_no_internet_action">ಈ ಕ್ರಿಯೆಗೆ ನಿಮಗೆ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕ ಬೇಕು</string>
+    <string name="retry">ಮರುಪ್ರಯತ್ನಿಸಿ</string>
+
+    <!-- Home -->
+    <string name="home_welcome_name">ಸ್ವಾಗತ, %1$s</string>
+    <string name="home_welcome_default">ಸ್ವಾಗತ</string>
+    <string name="home_search_area_label">ಹುಡುಕಾಟ ಪ್ರದೇಶ</string>
+    <string name="home_select_area">ಪ್ರದೇಶ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="home_change_area">ಬದಲಾಯಿಸಿ</string>
+    <string name="blood_banks_near_location">%1$s ಹತ್ತಿರದ ರಕ್ತನಿಧಿಗಳು</string>
+    <string name="blood_banks_find_nearby_maps">ನಿಮ್ಮ ಹತ್ತಿರದ ರಕ್ತನಿಧಿಗಳನ್ನು ಹುಡುಕಿ</string>
+    <string name="blood_banks_find_nearby_maps_sub">ನಿಮ್ಮ ನಿಖರ ಸ್ಥಳದ ಹತ್ತಿರದ ರಕ್ತನಿಧಿಗಳನ್ನು ನಕ್ಷೆಯಲ್ಲಿ ತೆರೆಯಿರಿ</string>
+
+    <!-- Phase A -->
+    <string name="donation_waiting_confirmation">ನಿಮ್ಮ ದಾನವನ್ನು ಖಚಿತಪಡಿಸಲು %1$s ಗಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ.</string>
+    <string name="donation_finalize_countdown">ಪ್ರತಿಕ್ರಿಯೆ ಇಲ್ಲದಿದ್ದರೆ %1$d ಗಂಟೆ(ಗಳಲ್ಲಿ) ನೀವೇ ಅಂತಿಮಗೊಳಿಸಬಹುದು.</string>
+    <string name="btn_self_confirm_donation">ದೃಢೀಕರಣವಿಲ್ಲದೆ ಅಂತಿಮಗೊಳಿಸಿ</string>
+    <string name="self_confirm_dialog_title">ದಾನವನ್ನು ಅಂತಿಮಗೊಳಿಸುವುದೇ?</string>
+    <string name="self_confirm_dialog_message">ನೀವು ಈ ದಾನವನ್ನು ವರದಿ ಮಾಡಿ 72 ಗಂಟೆಗಳಿಗಿಂತ ಹೆಚ್ಚು ಸಮಯವಾಗಿದೆ. ನಿಮ್ಮ ಇತಿಹಾಸದಲ್ಲಿ ದಾಖಲಿಸಲು ಈಗಲೇ ಅಂತಿಮಗೊಳಿಸುವುದೇ?</string>
+    <string name="requester_confirm_question">%1$s ಅವರು ರಕ್ತದಾನ ಮಾಡಿರುವುದಾಗಿ ಹೇಳಿದ್ದಾರೆ. ಇದು ನಡೆದಿದೆಯೇ?</string>
+    <string name="btn_yes_confirm">ಹೌದು, ಖಚಿತಪಡಿಸಿ</string>
+    <string name="btn_no_did_not_happen">ಇಲ್ಲ, ನಡೆಯಲಿಲ್ಲ</string>
+    <string name="confirm_donation_dialog_title">ದಾನವನ್ನು ಖಚಿತಪಡಿಸುವುದೇ?</string>
+    <string name="confirm_donation_dialog_message">ಖಚಿತಪಡಿಸುವುದರಿಂದ ಈ ವಿನಂತಿ ಪೂರ್ಣಗೊಳ್ಳುತ್ತದೆ ಮತ್ತು ದಾನಿಗೆ ಕ್ರೆಡಿಟ್ ಸಿಗುತ್ತದೆ.</string>
+    <string name="dispute_donation_dialog_title">ದಾನ ನಡೆಯಲಿಲ್ಲವೇ?</string>
+    <string name="dispute_donation_dialog_message">ಇದು ವಿನಂತಿಯನ್ನು ಮತ್ತೆ ಸ್ವೀಕರಿಸಿದ ಸ್ಥಿತಿಗೆ ತರುತ್ತದೆ.</string>
+    <string name="report_donation_dialog_title">ದಾನವನ್ನು ವರದಿ ಮಾಡುವುದೇ?</string>
+    <string name="report_donation_dialog_message">ನೀವು ದಾನ ಮಾಡಿರುವುದನ್ನು ಖಚಿತಪಡಿಸಲು ವಿನಂತಿದಾರರನ್ನು ಕೇಳಲಾಗುತ್ತದೆ.</string>
+    <string name="timeline_title">ವಿನಂತಿಯ ಟೈಮ್‌ಲೈನ್</string>
+    <string name="timeline_self_confirmed">ಸ್ವಯಂ-ಖಚಿತಪಡಿಸಲಾಗಿದೆ</string>
+    <string name="home_summary_title">ಹತ್ತಿರದ ವಿನಂತಿಗಳ ಸಾರಾಂಶ</string>
+    <string name="home_summary_matching_format">%2$d ಕಿ.ಮೀ ಒಳಗೆ %1$d ತೆರೆದ ವಿನಂತಿ(ಗಳು) ಹೊಂದಿಕೆಯಾಗುತ್ತವೆ</string>
+    <string name="home_summary_no_matching">%1$d ಕಿ.ಮೀ ಒಳಗೆ ಹೊಂದಿಕೆಯಾಗುವ ವಿನಂತಿಗಳಿಲ್ಲ</string>
+    <string name="home_summary_no_location">ಹತ್ತಿರದ ವಿನಂತಿಗಳನ್ನು ನೋಡಲು ನಿಮ್ಮ ಸ್ಥಳವನ್ನು ಸೇರಿಸಿ</string>
+    <string name="home_summary_eligible">ರಕ್ತದಾನಕ್ಕೆ ಅರ್ಹರಾಗಿದ್ದೀರಿ</string>
+    <string name="home_summary_cooldown_format">ನೀವು %1$s ರಂದು ಮತ್ತೆ ದಾನ ಮಾಡಬಹುದು</string>
+    <string name="home_summary_tap_hint">ಎಲ್ಲಾ ವಿನಂತಿಗಳನ್ನು ನೋಡಲು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="btn_need_blood_now">ಈಗಲೇ ರಕ್ತ ಬೇಕು</string>
+    <string name="need_blood_pick_group_title">ಯಾವ ರಕ್ತದ ಗುಂಪು ಬೇಕು?</string>
+
+    <!-- Phase B -->
+    <string name="alerts_channel_name">ಹೊಂದಿಕೆಯಾಗುವ ರಕ್ತ ವಿನಂತಿಗಳು</string>
+    <string name="alerts_channel_desc">ನಿಮ್ಮ ಪ್ರದೇಶದ ಹತ್ತಿರದ ರಕ್ತ ವಿನಂತಿಗಳ ಆವರ್ತಕ ಸ್ಥಳೀಯ ಎಚ್ಚರಿಕೆಗಳು</string>
+    <string name="alerts_switch_title">ಹತ್ತಿರದ ವಿನಂತಿ ಎಚ್ಚರಿಕೆಗಳು</string>
+    <string name="alerts_switch_summary">ಇಂಟರ್ನೆಟ್ ಇರುವಾಗ ಸುಮಾರು ಪ್ರತಿ 30 ನಿಮಿಷಗಳಿಗೊಮ್ಮೆ ಪರಿಶೀಲಿಸುತ್ತದೆ. ಫೋನ್ ಬ್ಯಾಟರಿ ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಂದ ಎಚ್ಚರಿಕೆಗಳು ತಡವಾಗಬಹುದು.</string>
+    <string name="alerts_permission_rationale_title">ಅಧಿಸೂಚನೆಗಳನ್ನು ಅನುಮತಿಸಿ</string>
+    <string name="alerts_permission_rationale_body">ಹತ್ತಿರದಲ್ಲಿ ಹೊಂದಿಕೆಯಾಗುವ ರಕ್ತ ವಿನಂತಿ ಕಂಡುಬಂದಾಗ ನಿಮಗೆ ತಿಳಿಸಲು LifeLink ಗೆ ಅಧಿಸೂಚನೆ ಅನುಮತಿ ಬೇಕು.</string>
+    <string name="alerts_permission_settings_body">ಅಧಿಸೂಚನೆ ಅನುಮತಿಯನ್ನು ನಿರಾಕರಿಸಲಾಗಿದೆ. LifeLink ಗಾಗಿ ಅಧಿಸೂಚನೆಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲು ಆಪ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ.</string>
+    <string name="alerts_open_settings">ಆಪ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="alerts_enabled_toast">ಹತ್ತಿರದ ವಿನಂತಿ ಎಚ್ಚರಿಕೆಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ</string>
+    <string name="alerts_disabled_toast">ಹತ್ತಿರದ ವಿನಂತಿ ಎಚ್ಚರಿಕೆಗಳನ್ನು ಆಫ್ ಮಾಡಲಾಗಿದೆ</string>
+    <string name="alerts_notification_title_one">ನಿಮ್ಮ ಹತ್ತಿರ 1 ಹೊಸ ರಕ್ತ ವಿನಂತಿ</string>
+    <string name="alerts_notification_title_many">ನಿಮ್ಮ ಹತ್ತಿರ %1$d ಹೊಸ ರಕ್ತ ವಿನಂತಿಗಳು</string>
+
+    <!-- Phase C -->
+    <string name="admin_menu_review_reports">ನಿರ್ವಾಹಕ: ವರದಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ</string>
+    <string name="admin_reports_title">ವರದಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ</string>
+    <string name="admin_filter_open">ತೆರೆದಿದೆ</string>
+    <string name="admin_filter_reviewed">ಪರಿಶೀಲಿಸಲಾಗಿದೆ</string>
+    <string name="admin_btn_view_target">ಗುರಿ ನೋಡಿ</string>
+    <string name="admin_btn_mark_reviewed">ಪರಿಶೀಲಿಸಲಾಗಿದೆ ಎಂದು ಗುರುತಿಸಿ</string>
+    <string name="admin_reports_empty">ಈ ವಿಭಾಗದಲ್ಲಿ ಯಾವುದೇ ವರದಿಗಳಿಲ್ಲ.</string>
+    <string name="admin_report_marked_reviewed">ವರದಿಯನ್ನು ಪರಿಶೀಲಿಸಲಾಗಿದೆ ಎಂದು ಗುರುತಿಸಲಾಗಿದೆ.</string>
+    <string name="admin_report_missing_target">ಈ ವರದಿಗೆ ಯಾವುದೇ ಗುರಿ ID ಲಿಂಕ್ ಆಗಿಲ್ಲ.</string>
+    <string name="admin_limitation_note">ಸೂಚನೆ: ಆಪ್ ಒಳಗಿನಿಂದ ಖಾತೆಗಳನ್ನು ಅಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ತೆಗೆದುಹಾಕಲು Firebase Console ಬಳಸಿ.</string>
+
+    <!-- Phase D1 -->
+    <string name="btn_share_certificate">ಪ್ರಮಾಣಪತ್ರ ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="cert_title">ಪ್ರಶಂಸಾ ಪ್ರಮಾಣಪತ್ರ</string>
+    <string name="cert_presented_to">ಹೆಮ್ಮೆಯಿಂದ ಪ್ರದಾನ ಮಾಡಲಾಗಿದೆ</string>
+    <string name="cert_body_line1">ಉದಾರವಾಗಿ ರಕ್ತದಾನ ಮಾಡಿ ಜೀವ ಉಳಿಸಲು ಸಹಾಯ ಮಾಡಿದ್ದಕ್ಕಾಗಿ.</string>
+    <string name="cert_hospital_line">ಆಸ್ಪತ್ರೆ: %1$s</string>
+    <string name="cert_date_line">ದಿನಾಂಕ: %1$s</string>
+    <string name="cert_self_recorded_note">ಸ್ವಯಂ-ದಾಖಲಿಸಿದ ಧನ್ಯವಾದ ಪ್ರಮಾಣಪತ್ರ. ಅಧಿಕೃತ ವೈದ್ಯಕೀಯ ದಾಖಲೆಯಲ್ಲ.</string>
+    <string name="cert_share_no_app">ಈ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಹಂಚಿಕೊಳ್ಳಲು ಯಾವುದೇ ಆಪ್ ಕಂಡುಬಂದಿಲ್ಲ.</string>
+    <string name="cert_share_error">ಪ್ರಮಾಣಪತ್ರ ರಚಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+
+    <!-- Phase D2 -->
+    <string name="settings_language_title">ಭಾಷೆ</string>
+    <string name="settings_language_subtitle">ನಿಮ್ಮ ಆದ್ಯತೆಯ ಆಪ್ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="lang_system">ಸಿಸ್ಟಮ್ ಡೀಫಾಲ್ಟ್</string>
+    <string name="lang_english">English</string>
+    <string name="lang_kannada">ಕನ್ನಡ (Kannada)</string>
+    <string name="lang_hindi">हिन्दी (Hindi)</string>
+    <string name="lang_telugu">తెలుగు (Telugu)</string>
+    <string name="lang_tamil">தமிழ் (Tamil)</string>
+    <string name="lang_malayalam">മലയാളം (Malayalam)</string>
+    <string name="lang_marathi">मराठी (Marathi)</string>
+    <string name="lang_bengali">বাংলা (Bengali)</string>
+    <string name="lang_gujarati">ગુજરાતી (Gujarati)</string>
+
+    <!-- Phase D3 -->
+    <string name="demand_insights_title">ನಿಮ್ಮ ಹತ್ತಿರದ ರಕ್ತದ ಬೇಡಿಕೆ</string>
+    <string name="demand_insights_subtitle">ನಿಮ್ಮ ಸ್ಥಳದ 25 ಕಿ.ಮೀ ಒಳಗೆ ಕಳೆದ 30 ದಿನಗಳು</string>
+    <string name="demand_no_location">ಹತ್ತಿರದ ರಕ್ತದ ಬೇಡಿಕೆಯನ್ನು ನೋಡಲು ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಸ್ಥಳವನ್ನು ಸೇರಿಸಿ.</string>
+    <string name="demand_set_location_btn">ಪ್ರೊಫೈಲ್‌ಗೆ ಹೋಗಿ</string>
+    <string name="demand_empty">ಕಳೆದ 30 ದಿನಗಳಲ್ಲಿ ನಿಮ್ಮ ಹತ್ತಿರ ಯಾವುದೇ ವಿನಂತಿಗಳು ದಾಖಲಾಗಿಲ್ಲ.</string>
+    <string name="demand_total_label">ಒಟ್ಟು ವಿನಂತಿಗಳು (30 ದಿನ)</string>
+    <string name="demand_urgent_share_label">ಗಂಭೀರ / ತುರ್ತು ಪಾಲು</string>
+    <string name="demand_by_group_title">ರಕ್ತದ ಗುಂಪಿನ ಪ್ರಕಾರ ವಿನಂತಿಗಳು</string>
+    <string name="demand_disclaimer">LifeLink ನಲ್ಲಿ ಪೋಸ್ಟ್ ಮಾಡಿದ ವಿನಂತಿಗಳ ಆಧಾರದ ಮೇಲೆ ಮಾತ್ರ.</string>
+
+    <!-- Phase D4 -->
+    <string name="onboarding_skip">ಬಿಟ್ಟುಬಿಡಿ</string>
+    <string name="onboarding_next">ಮುಂದೆ</string>
+    <string name="onboarding_get_started">ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="onboarding_slide1_title">ನಿಮ್ಮ ಹತ್ತಿರದ ದಾನಿಗಳನ್ನು ಹುಡುಕಿ</string>
+    <string name="onboarding_slide1_body">ರಕ್ತದ ಗುಂಪು ಮತ್ತು ದೂರದ ಆಧಾರದ ಮೇಲೆ ಹತ್ತಿರದ ಹೊಂದಾಣಿಕೆಯ ದಾನಿಗಳನ್ನು ಕ್ಷಣಗಳಲ್ಲಿ ಹುಡುಕಿ.</string>
+    <string name="onboarding_slide2_title">ನಿಮ್ಮ ಫೋನ್ ಸಂಖ್ಯೆ ಖಾಸಗಿಯಾಗಿರುತ್ತದೆ</string>
+    <string name="onboarding_slide2_body">ಪರಿಶೀಲಿಸಿದ ದಾನಿ ನಿಮ್ಮ ವಿನಂತಿಯನ್ನು ಸ್ವೀಕರಿಸುವವರೆಗೆ ಸಂಪರ್ಕ ವಿವರಗಳು ಮರೆಯಾಗಿರುತ್ತವೆ.</string>
+    <string name="onboarding_slide3_title">ದಾನ ನಿಯಮಗಳು ದಾನಿಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿರಿಸುತ್ತವೆ</string>
+    <string name="onboarding_slide3_body">ರಕ್ತದ ಹೊಂದಾಣಿಕೆ ಮತ್ತು 90/120 ದಿನಗಳ ವಿರಾಮ ತಪಾಸಣೆಗಳು ಪ್ರತಿಯೊಬ್ಬ ದಾನಿಯನ್ನು ರಕ್ಷಿಸುತ್ತವೆ.</string>
+</resources>

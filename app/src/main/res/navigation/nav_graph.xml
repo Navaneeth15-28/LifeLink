@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <action
+        android:id="@+id/action_global_verifyEmailFragment"
+        app:destination="@id/verifyEmailFragment" />
+
+    <!-- Splash Screen -->
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.example.lifelink.ui.info.SplashFragment"
+        android:label="LifeLink"
+        tools:layout="@layout/fragment_splash">
+        <action
+            android:id="@+id/action_splashFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_splashFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_splashFragment_to_verifyEmailFragment"
+            app:destination="@id/verifyEmailFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_splashFragment_to_onboardingFragment"
+            app:destination="@id/onboardingFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/onboardingFragment"
+        android:name="com.example.lifelink.ui.info.OnboardingFragment"
+        android:label="Welcome"
+        tools:layout="@layout/fragment_onboarding">
+        <action
+            android:id="@+id/action_onboardingFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/onboardingFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Authentication Flow -->
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.lifelink.ui.auth.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_registerFragment"
+            app:destination="@id/registerFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_loginFragment_to_verifyEmailFragment"
+            app:destination="@id/verifyEmailFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.example.lifelink.ui.auth.RegisterFragment"
+        android:label="Register"
+        tools:layout="@layout/fragment_register">
+        <action
+            android:id="@+id/action_registerFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_registerFragment_to_verifyEmailFragment"
+            app:destination="@id/verifyEmailFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/verifyEmailFragment"
+        android:name="com.example.lifelink.ui.auth.VerifyEmailFragment"
+        android:label="@string/verify_email_title"
+        tools:layout="@layout/fragment_verify_email">
+        <action
+            android:id="@+id/action_verifyEmailFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/verifyEmailFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_verifyEmailFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Main Dashboard -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.lifelink.ui.home.HomeFragment"
+        android:label="@string/nav_home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homeFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/homeFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_homeFragment_to_donorListFragment"
+            app:destination="@id/donorListFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_createRequestFragment"
+            app:destination="@id/createRequestFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_editProfileFragment"
+            app:destination="@id/editProfileFragment" />
+    </fragment>
+
+    <!-- Donor Search Flow -->
+    <fragment
+        android:id="@+id/donorListFragment"
+        android:name="com.example.lifelink.ui.donors.DonorListFragment"
+        android:label="Compatible Donors"
+        tools:layout="@layout/fragment_donor_list">
+        <action
+            android:id="@+id/action_donorListFragment_to_donorDetailFragment"
+            app:destination="@id/donorDetailFragment" />
+        <action
+            android:id="@+id/action_donorListFragment_to_bloodBanksFragment"
+            app:destination="@id/bloodBanksFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/donorDetailFragment"
+        android:name="com.example.lifelink.ui.donors.DonorDetailFragment"
+        android:label="Donor Details"
+        tools:layout="@layout/fragment_donor_detail">
+        <action
+            android:id="@+id/action_donorDetailFragment_to_createRequestFragment"
+            app:destination="@id/createRequestFragment" />
+    </fragment>
+
+    <!-- Blood Requests Flow -->
+    <fragment
+        android:id="@+id/allRequestsFragment"
+        android:name="com.example.lifelink.ui.requests.AllRequestsFragment"
+        android:label="@string/nav_all_requests"
+        tools:layout="@layout/fragment_all_requests">
+        <action
+            android:id="@+id/action_allRequestsFragment_to_createRequestFragment"
+            app:destination="@id/createRequestFragment" />
+        <action
+            android:id="@+id/action_allRequestsFragment_to_requestDetailFragment"
+            app:destination="@id/requestDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/createRequestFragment"
+        android:name="com.example.lifelink.ui.requests.CreateRequestFragment"
+        android:label="Create Request"
+        tools:layout="@layout/fragment_create_request" />
+
+    <fragment
+        android:id="@+id/myRequestsFragment"
+        android:name="com.example.lifelink.ui.requests.MyRequestsFragment"
+        android:label="@string/nav_my_requests"
+        tools:layout="@layout/fragment_my_requests">
+        <action
+            android:id="@+id/action_myRequestsFragment_to_createRequestFragment"
+            app:destination="@id/createRequestFragment" />
+        <action
+            android:id="@+id/action_myRequestsFragment_to_requestDetailFragment"
+            app:destination="@id/requestDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/requestDetailFragment"
+        android:name="com.example.lifelink.ui.requests.RequestDetailFragment"
+        android:label="Request Details"
+        tools:layout="@layout/fragment_request_detail" />
+
+    <!-- User Profile & Info Flow -->
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.lifelink.ui.profile.ProfileFragment"
+        android:label="@string/nav_profile"
+        tools:layout="@layout/fragment_profile">
+        <action
+            android:id="@+id/action_profileFragment_to_editProfileFragment"
+            app:destination="@id/editProfileFragment" />
+        <action
+            android:id="@+id/action_profileFragment_to_donationHistoryFragment"
+            app:destination="@id/donationHistoryFragment" />
+        <action
+            android:id="@+id/action_profileFragment_to_settingsFragment"
+            app:destination="@id/settingsFragment" />
+        <action
+            android:id="@+id/action_profileFragment_to_disclaimerFragment"
+            app:destination="@id/disclaimerFragment" />
+        <action
+            android:id="@+id/action_profileFragment_to_bloodBanksFragment"
+            app:destination="@id/bloodBanksFragment" />
+        <action
+            android:id="@+id/action_profileFragment_to_demandInsightsFragment"
+            app:destination="@id/demandInsightsFragment" />
+        <action
+            android:id="@+id/action_profileFragment_to_adminReportsFragment"
+            app:destination="@id/adminReportsFragment" />
+        <action
+            android:id="@+id/action_profileFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/profileFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/editProfileFragment"
+        android:name="com.example.lifelink.ui.profile.EditProfileFragment"
+        android:label="Edit Profile"
+        tools:layout="@layout/fragment_edit_profile" />
+
+    <fragment
+        android:id="@+id/donationHistoryFragment"
+        android:name="com.example.lifelink.ui.profile.DonationHistoryFragment"
+        android:label="Donation History"
+        tools:layout="@layout/fragment_donation_history" />
+
+    <fragment
+        android:id="@+id/demandInsightsFragment"
+        android:name="com.example.lifelink.ui.info.DemandInsightsFragment"
+        android:label="@string/demand_insights_title"
+        tools:layout="@layout/fragment_demand_insights" />
+
+    <fragment
+        android:id="@+id/adminReportsFragment"
+        android:name="com.example.lifelink.ui.info.AdminReportsFragment"
+        android:label="@string/admin_reports_title"
+        tools:layout="@layout/fragment_admin_reports">
+        <action
+            android:id="@+id/action_adminReportsFragment_to_donorDetailFragment"
+            app:destination="@id/donorDetailFragment" />
+        <action
+            android:id="@+id/action_adminReportsFragment_to_requestDetailFragment"
+            app:destination="@id/requestDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.lifelink.ui.info.SettingsFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_settings">
+        <action
+            android:id="@+id/action_settingsFragment_to_disclaimerFragment"
+            app:destination="@id/disclaimerFragment" />
+        <action
+            android:id="@+id/action_settingsFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/disclaimerFragment"
+        android:name="com.example.lifelink.ui.info.DisclaimerFragment"
+        android:label="@string/medical_disclaimer_title"
+        tools:layout="@layout/fragment_disclaimer" />
+
+    <fragment
+        android:id="@+id/bloodBanksFragment"
+        android:name="com.example.lifelink.ui.info.BloodBanksFragment"
+        android:label="@string/blood_banks_title"
+        tools:layout="@layout/fragment_blood_banks" />
+
+</navigation>

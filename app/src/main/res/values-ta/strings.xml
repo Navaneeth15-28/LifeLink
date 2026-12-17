@@ -1,0 +1,190 @@
+<resources>
+    <string name="app_name">LifeLink</string>
+    <string name="tagline">இரத்த தானம் செய்பவர்களை இணைப்போம், உயிர்களைக் காப்போம்</string>
+
+    <!-- Bottom Navigation Titles -->
+    <string name="nav_home">முகப்பு</string>
+    <string name="nav_all_requests">அனைத்து கோரிக்கைகள்</string>
+    <string name="nav_my_requests">எனது கோரிக்கைகள்</string>
+    <string name="nav_profile">சுயவிவரம்</string>
+
+    <!-- Medical Disclaimer, Privacy & About Strings -->
+    <string name="medical_disclaimer_title">மருத்துவ மறுப்பு &amp; தனியுரிமை</string>
+    <string name="medical_disclaimer_body">LifeLink மக்களை மட்டுமே இணைக்கிறது. இது மருத்துவ பரிசோதனை, ஆலோசனை அல்லது சரிபார்ப்பை வழங்காது.</string>
+    <string name="privacy_phone_email_age">தானம் செய்பவர் கோரிக்கையை ஏற்ற பின்னரே தொலைபேசி எண்கள் காட்டப்படும். மின்னஞ்சலும் வயதும் மற்றவர்களுக்கு ஒருபோதும் காட்டப்படாது.</string>
+    <string name="privacy_disclaimer_body">பயனர் சம்மதித்தால், அருகிலுள்ள தானம் செய்பவர்களைக் கண்டறிய தோராயமான இடம் (சுமார் 1 கி.மீ) மட்டுமே சேமிக்கப்படும். துல்லியமான இடம் ஒருபோதும் சேமிக்கப்படாது.</string>
+    <string name="compatibility_whole_blood_note">காட்டப்படும் இரத்தப் பொருத்தம் முழு இரத்தத்திற்கு மட்டுமே. மருத்துவர் அல்லது இரத்த வங்கி இறுதி முடிவை எடுக்கும்.</string>
+    <string name="cooldown_rule_note">இடைவெளி விதி: இரத்த தானத்திற்கு இடையே ஆண்கள் 90 நாட்களும் பெண்கள் 120 நாட்களும் காத்திருக்க வேண்டும்.</string>
+    <string name="eligibility_final_note">குறிப்பு: தானம் செய்பவரின் தகுதி குறித்த இறுதி முடிவு இரத்த வங்கி அல்லது மருத்துவமனைக்கு உரியது.</string>
+
+    <!-- Share Request Template -->
+    <string name="share_request_template">அவசர இரத்தம் தேவை: %1$s, %2$d யூனிட்(கள்), %3$s. மருத்துவமனை: %4$s, %5$s. பதிலளிக்க LifeLink செயலியைத் திறக்கவும்.</string>
+
+    <!-- Donation Badges -->
+    <string name="my_badges_title">எனது பேட்ஜ்கள்</string>
+    <string name="donations_count_format">%1$d தானங்கள்</string>
+    <string name="badge_progress_format">%2$s திறக்க இன்னும் %1$d தானம்(கள்) தேவை</string>
+    <string name="badge_all_unlocked">அனைத்து பேட்ஜ்களையும் திறந்துவிட்டீர்கள். உயிர்களைக் காத்தமைக்கு நன்றி!</string>
+    <string name="badge_congrats_title">புதிய பேட்ஜ் திறக்கப்பட்டது!</string>
+    <string name="badge_congrats_message">நீங்கள் \'%1$s\' பேட்ஜைப் பெற்றுள்ளீர்கள்!</string>
+    <string name="badge_requirement_format">%1$d தானம்(கள்) தேவை.</string>
+    <string name="badge_status_earned">நிலை: திறக்கப்பட்டது</string>
+    <string name="badge_status_locked">நிலை: பூட்டப்பட்டது</string>
+    <string name="ok">சரி</string>
+
+    <!-- Blood Banks & Helplines Directory -->
+    <string name="blood_banks_title">இரத்த வங்கிகள் &amp; உதவி எண்கள்</string>
+    <string name="blood_banks_subtitle">ஆஃப்லைன் பட்டியல் &amp; அதிகாரப்பூர்வ இருப்பு தளம்</string>
+    <string name="eraktkosh_title">ஆன்லைன் இரத்த இருப்பு (e-RaktKosh)</string>
+    <string name="eraktkosh_subtitle">eraktkosh.in இல் அரசு இரத்த இருப்பைச் சரிபார்க்கவும்</string>
+    <string name="eraktkosh_url">https://www.eraktkosh.in</string>
+    <string name="blood_banks_search_hint">பெயர், நகரம் அல்லது மாவட்டத்தால் தேடவும்</string>
+    <string name="blood_banks_disclaimer">இருப்பு மற்றும் தொடர்பு விவரங்கள் மாறலாம். இரத்த வங்கியுடன் உறுதிப்படுத்தவும்.</string>
+    <string name="blood_banks_empty">பதிவுகள் எதுவும் இல்லை</string>
+    <string name="blood_banks_no_browser">e-RaktKosh திறக்க உலாவி செயலி கிடைக்கவில்லை.</string>
+    <string name="donor_empty_contact_bank">தானம் செய்பவர்கள் இல்லை. இரத்த வங்கியைத் தொடர்பு கொள்ளவும்</string>
+    <string name="call">அழைக்கவும்</string>
+    <string name="directions">வழிகள்</string>
+    <string name="filter_all">அனைத்தும்</string>
+    <string name="filter_blood_bank">இரத்த வங்கி</string>
+    <string name="filter_hospital">மருத்துவமனை</string>
+    <string name="filter_helpline">உதவி எண்</string>
+
+    <!-- Email Verification -->
+    <string name="verify_email_title">மின்னஞ்சலைச் சரிபார்க்கவும்</string>
+    <string name="verify_email_body">%1$s க்கு சரிபார்ப்பு இணைப்பை அனுப்பியுள்ளோம். அதைத் திறந்து, திரும்பி வந்து கீழே தட்டவும்.</string>
+    <string name="verify_email_spam_hint">மின்னஞ்சல் தெரியவில்லை எனில் ஸ்பேம் அல்லது ஜங்க் கோப்புறையைப் பார்க்கவும்.</string>
+    <string name="btn_i_have_verified">நான் சரிபார்த்துவிட்டேன்</string>
+    <string name="btn_resend_email">மின்னஞ்சலை மீண்டும் அனுப்பு</string>
+    <string name="btn_resend_cooldown">%1$d வினாடிகளில் மீண்டும் அனுப்பு</string>
+    <string name="btn_logout">வெளியேறு</string>
+    <string name="verify_not_yet">இன்னும் சரிபார்க்கப்படவில்லை. முதலில் மின்னஞ்சலில் உள்ள இணைப்பைக் கிளிக் செய்யவும்.</string>
+    <string name="verify_success">மின்னஞ்சல் சரிபார்க்கப்பட்டது! LifeLink க்கு வரவேற்கிறோம்.</string>
+    <string name="verify_sent">சரிபார்ப்பு மின்னஞ்சல் அனுப்பப்பட்டது. இன்பாக்ஸைப் பார்க்கவும்.</string>
+    <string name="verify_required_message">தயவுசெய்து முதலில் உங்கள் மின்னஞ்சலைச் சரிபார்க்கவும்</string>
+    <string name="verify_now">மின்னஞ்சலைச் சரிபார்க்கவும்</string>
+
+    <!-- Delete Account -->
+    <string name="btn_delete_account">எனது கணக்கை நீக்கு</string>
+    <string name="delete_account_title">கணக்கை நீக்கு</string>
+    <string name="delete_account_confirm_message">இது உங்கள் சுயவிவரம், தான வரலாறு மற்றும் தனிப்பட்ட தொடர்பு விவரங்களை நிரந்தரமாக நீக்கி, திறந்த கோரிக்கைகளை ரத்து செய்யும். இதைத் திரும்பப் பெற முடியாது.</string>
+    <string name="delete_account_password_hint">உறுதிப்படுத்த உங்கள் கடவுச்சொல்லை உள்ளிடவும்</string>
+    <string name="delete_account_password_required">உங்கள் கடவுச்சொல்லை உள்ளிடவும்.</string>
+    <string name="delete_account_btn_confirm">நிரந்தரமாக நீக்கு</string>
+    <string name="delete_account_success">உங்கள் கணக்கு நீக்கப்பட்டது.</string>
+    <string name="cancel">ரத்து செய்</string>
+
+    <!-- Offline / Network -->
+    <string name="error_no_internet_action">இந்தச் செயலுக்கு இணைய இணைப்பு தேவை</string>
+    <string name="retry">மீண்டும் முயற்சிக்கவும்</string>
+
+    <!-- Home -->
+    <string name="home_welcome_name">வரவேற்கிறோம், %1$s</string>
+    <string name="home_welcome_default">வரவேற்கிறோம்</string>
+    <string name="home_search_area_label">தேடல் பகுதி</string>
+    <string name="home_select_area">பகுதியைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="home_change_area">மாற்று</string>
+    <string name="blood_banks_near_location">%1$s அருகிலுள்ள இரத்த வங்கிகள்</string>
+    <string name="blood_banks_find_nearby_maps">அருகிலுள்ள இரத்த வங்கிகளைக் கண்டறியவும்</string>
+    <string name="blood_banks_find_nearby_maps_sub">உங்கள் துல்லியமான இடத்திற்கு அருகிலுள்ள இரத்த வங்கிகளை Maps இல் திறக்கவும்</string>
+
+    <!-- Phase A -->
+    <string name="donation_waiting_confirmation">உங்கள் தானத்தை உறுதிப்படுத்த %1$s க்காக காத்திருக்கிறது.</string>
+    <string name="donation_finalize_countdown">பதில் இல்லை எனில் %1$d மணி நேரத்தில் நீங்களே இறுதி செய்யலாம்.</string>
+    <string name="btn_self_confirm_donation">உறுதிப்படுத்தல் இன்றி இறுதி செய்</string>
+    <string name="self_confirm_dialog_title">தானத்தை இறுதி செய்யவா?</string>
+    <string name="self_confirm_dialog_message">இந்த தானத்தைப் புகாரளித்து 72 மணி நேரத்திற்கு மேல் ஆகிவிட்டது. உங்கள் வரலாற்றில் பதிவு செய்ய இப்போது இறுதி செய்யவா?</string>
+    <string name="requester_confirm_question">%1$s இரத்த தானம் செய்ததாகக் கூறுகிறார். அது நடந்ததா?</string>
+    <string name="btn_yes_confirm">ஆம், உறுதிப்படுத்து</string>
+    <string name="btn_no_did_not_happen">இல்லை, நடக்கவில்லை</string>
+    <string name="confirm_donation_dialog_title">தானத்தை உறுதிப்படுத்தவா?</string>
+    <string name="confirm_donation_dialog_message">உறுதிப்படுத்துவது இந்தக் கோரிக்கையை நிறைவடையச் செய்து தானம் செய்தவருக்கு கிரெடிட் வழங்கும்.</string>
+    <string name="dispute_donation_dialog_title">தானம் நடக்கவில்லையா?</string>
+    <string name="dispute_donation_dialog_message">இது கோரிக்கையை மீண்டும் ஏற்கப்பட்ட நிலைக்கு மாற்றும்.</string>
+    <string name="report_donation_dialog_title">தானத்தைப் புகாரளிக்கவா?</string>
+    <string name="report_donation_dialog_message">நீங்கள் தானம் செய்ததை உறுதிப்படுத்த கோரிக்கையாளரிடம் கேட்கப்படும். உறுதிப்படுத்திய பிறகே இடைவெளியும் பேட்ஜும் தொடங்கும்.</string>
+    <string name="timeline_title">கோரிக்கை காலவரிசை</string>
+    <string name="timeline_self_confirmed">சுய-உறுதிப்படுத்தப்பட்டது</string>
+    <string name="home_summary_title">அருகிலுள்ள கோரிக்கைகள் சுருக்கம்</string>
+    <string name="home_summary_matching_format">%2$d கி.மீக்குள் %1$d திறந்த கோரிக்கை(கள்) உங்களுக்குப் பொருந்துகின்றன</string>
+    <string name="home_summary_no_matching">%1$d கி.மீக்குள் பொருந்தும் கோரிக்கைகள் இல்லை</string>
+    <string name="home_summary_no_location">அருகிலுள்ள கோரிக்கைகளைக் காண உங்கள் இடத்தைச் சேர்க்கவும்</string>
+    <string name="home_summary_eligible">தானம் செய்யத் தகுதியானவர்</string>
+    <string name="home_summary_cooldown_format">%1$s அன்று மீண்டும் தானம் செய்யலாம்</string>
+    <string name="home_summary_tap_hint">அனைத்து கோரிக்கைகளையும் காண தட்டவும்</string>
+    <string name="btn_need_blood_now">இப்போதே இரத்தம் தேவை</string>
+    <string name="need_blood_pick_group_title">எந்த இரத்த வகை தேவை?</string>
+
+    <!-- Phase B -->
+    <string name="alerts_channel_name">பொருந்தும் இரத்த கோரிக்கைகள்</string>
+    <string name="alerts_channel_desc">உங்கள் பகுதிக்கு அருகிலுள்ள இரத்த கோரிக்கைகளுக்கான காலமுறை உள்ளூர் அறிவிப்புகள்</string>
+    <string name="alerts_switch_title">அருகிலுள்ள கோரிக்கை அறிவிப்புகள்</string>
+    <string name="alerts_switch_summary">இணையம் இருக்கும்போது சுமார் 30 நிமிடங்களுக்கு ஒருமுறை சரிபார்க்கும். பேட்டரி அமைப்புகளால் அறிவிப்புகள் தாமதமாகலாம்.</string>
+    <string name="alerts_permission_rationale_title">அறிவிப்புகளை அனுமதிக்கவும்</string>
+    <string name="alerts_permission_rationale_body">அருகில் பொருந்தும் இரத்த கோரிக்கை கிடைக்கும்போது தெரிவிக்க LifeLink க்கு அறிவிப்பு அனுமதி தேவை.</string>
+    <string name="alerts_permission_settings_body">அறிவிப்பு அனுமதி மறுக்கப்பட்டது. LifeLink க்கு அறிவிப்புகளை இயக்க செயலி அமைப்புகளைத் திறக்கவும்.</string>
+    <string name="alerts_open_settings">செயலி அமைப்புகள்</string>
+    <string name="alerts_enabled_toast">அருகிலுள்ள கோரிக்கை அறிவிப்புகள் இயக்கப்பட்டன</string>
+    <string name="alerts_disabled_toast">அருகிலுள்ள கோரிக்கை அறிவிப்புகள் நிறுத்தப்பட்டன</string>
+    <string name="alerts_notification_title_one">உங்கள் அருகில் 1 புதிய இரத்த கோரிக்கை</string>
+    <string name="alerts_notification_title_many">உங்கள் அருகில் %1$d புதிய இரத்த கோரிக்கைகள்</string>
+
+    <!-- Phase C -->
+    <string name="admin_menu_review_reports">நிர்வாகி: புகார்களை மதிப்பாய்வு செய்</string>
+    <string name="admin_reports_title">புகார்களை மதிப்பாய்வு செய்</string>
+    <string name="admin_filter_open">திறந்தது</string>
+    <string name="admin_filter_reviewed">மதிப்பாய்வு செய்யப்பட்டது</string>
+    <string name="admin_btn_view_target">இலக்கைக் காண்க</string>
+    <string name="admin_btn_mark_reviewed">மதிப்பாய்வு செய்ததாகக் குறி</string>
+    <string name="admin_reports_empty">இந்தப் பிரிவில் புகார்கள் இல்லை.</string>
+    <string name="admin_report_marked_reviewed">புகார் மதிப்பாய்வு செய்யப்பட்டதாகக் குறிக்கப்பட்டது.</string>
+    <string name="admin_report_missing_target">இந்தப் புகாருக்கு இலக்கு ID இல்லை.</string>
+    <string name="admin_limitation_note">குறிப்பு: செயலியின் உள்ளிருந்து கணக்குகளை நீக்க முடியாது. நீக்க Firebase Console ஐப் பயன்படுத்தவும்.</string>
+
+    <!-- Phase D1 -->
+    <string name="btn_share_certificate">சான்றிதழைப் பகிரவும்</string>
+    <string name="cert_title">பாராட்டுச் சான்றிதழ்</string>
+    <string name="cert_presented_to">பெருமையுடன் வழங்கப்படுகிறது</string>
+    <string name="cert_body_line1">தாராளமாக இரத்த தானம் செய்து ஒரு உயிரைக் காக்க உதவியதற்காக.</string>
+    <string name="cert_hospital_line">மருத்துவமனை: %1$s</string>
+    <string name="cert_date_line">தேதி: %1$s</string>
+    <string name="cert_self_recorded_note">சுயமாகப் பதிவு செய்யப்பட்ட நன்றி சான்றிதழ். அதிகாரப்பூர்வ மருத்துவப் பதிவு அல்ல.</string>
+    <string name="cert_share_no_app">இந்தச் சான்றிதழைப் பகிர செயலி எதுவும் கிடைக்கவில்லை.</string>
+    <string name="cert_share_error">சான்றிதழை உருவாக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+
+    <!-- Phase D2 -->
+    <string name="settings_language_title">மொழி</string>
+    <string name="settings_language_subtitle">உங்கள் விருப்பமான செயலி மொழியைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="lang_system">கணினி இயல்புநிலை</string>
+    <string name="lang_english">English</string>
+    <string name="lang_kannada">ಕನ್ನಡ (Kannada)</string>
+    <string name="lang_hindi">हिन्दी (Hindi)</string>
+    <string name="lang_telugu">తెలుగు (Telugu)</string>
+    <string name="lang_tamil">தமிழ் (Tamil)</string>
+    <string name="lang_malayalam">മലയാളം (Malayalam)</string>
+    <string name="lang_marathi">मराठी (Marathi)</string>
+    <string name="lang_bengali">বাংলা (Bengali)</string>
+    <string name="lang_gujarati">ગુજરાતી (Gujarati)</string>
+
+    <!-- Phase D3 -->
+    <string name="demand_insights_title">உங்கள் அருகிலுள்ள இரத்தத் தேவை</string>
+    <string name="demand_insights_subtitle">உங்கள் சேமித்த இடத்திலிருந்து 25 கி.மீக்குள் கடந்த 30 நாட்கள்</string>
+    <string name="demand_no_location">அருகிலுள்ள இரத்தத் தேவையைக் காண சுயவிவரத்தில் உங்கள் இடத்தைச் சேர்க்கவும்.</string>
+    <string name="demand_set_location_btn">சுயவிவரத்திற்குச் செல்</string>
+    <string name="demand_empty">கடந்த 30 நாட்களில் உங்கள் அருகில் கோரிக்கைகள் எதுவும் பதிவாகவில்லை.</string>
+    <string name="demand_total_label">மொத்த கோரிக்கைகள் (30 நா)</string>
+    <string name="demand_urgent_share_label">மிக அவசர / அவசர பங்கு</string>
+    <string name="demand_by_group_title">இரத்த வகை வாரியான கோரிக்கைகள்</string>
+    <string name="demand_disclaimer">LifeLink இல் பதிவிடப்பட்ட கோரிக்கைகளின் அடிப்படையில் மட்டுமே.</string>
+
+    <!-- Phase D4 -->
+    <string name="onboarding_skip">தவிர்</string>
+    <string name="onboarding_next">அடுத்து</string>
+    <string name="onboarding_get_started">தொடங்குங்கள்</string>
+    <string name="onboarding_slide1_title">அருகிலுள்ள தானம் செய்பவர்களைக் கண்டறியவும்</string>
+    <string name="onboarding_slide1_body">இரத்த வகை மற்றும் தூரத்தின் அடிப்படையில் அருகிலுள்ள பொருத்தமான தானம் செய்பவர்களை நொடிகளில் தேடுங்கள்.</string>
+    <string name="onboarding_slide2_title">உங்கள் தொலைபேசி எண் தனிப்பட்டதாக இருக்கும்</string>
+    <string name="onboarding_slide2_body">சரிபார்க்கப்பட்ட தானம் செய்பவர் உங்கள் கோரிக்கையை ஏற்கும் வரை தொடர்பு விவரங்கள் மறைந்திருக்கும்.</string>
+    <string name="onboarding_slide3_title">தான விதிகள் தானம் செய்பவர்களைப் பாதுகாக்கின்றன</string>
+    <string name="onboarding_slide3_body">இரத்தப் பொருத்தம் மற்றும் 90/120 நாள் இடைவெளி சோதனைகள் ஒவ்வொரு தானம் செய்பவரையும் பாதுகாக்கின்றன.</string>
+</resources>

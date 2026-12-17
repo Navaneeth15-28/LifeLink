@@ -1,0 +1,190 @@
+<resources>
+    <string name="app_name">LifeLink</string>
+    <string name="tagline">रक्तदात्यांना जोडा, जीव वाचवा</string>
+
+    <!-- Bottom Navigation Titles -->
+    <string name="nav_home">मुख्यपृष्ठ</string>
+    <string name="nav_all_requests">सर्व विनंत्या</string>
+    <string name="nav_my_requests">माझ्या विनंत्या</string>
+    <string name="nav_profile">प्रोफाइल</string>
+
+    <!-- Medical Disclaimer, Privacy & About Strings -->
+    <string name="medical_disclaimer_title">वैद्यकीय अस्वीकरण आणि गोपनीयता</string>
+    <string name="medical_disclaimer_body">LifeLink फक्त लोकांना जोडते. हे वैद्यकीय तपासणी, सल्ला किंवा पडताळणी देत नाही.</string>
+    <string name="privacy_phone_email_age">दात्याने विनंती स्वीकारल्यानंतरच फोन नंबर दाखवले जातात. ईमेल आणि वय इतर वापरकर्त्यांना कधीही दाखवले जात नाही.</string>
+    <string name="privacy_disclaimer_body">वापरकर्त्याने संमती दिल्यास, जवळचे दाते शोधण्यासाठी फक्त अंदाजे स्थान (सुमारे 1 किमी) साठवले जाते. अचूक स्थान कधीही साठवले जात नाही.</string>
+    <string name="compatibility_whole_blood_note">दाखवलेली रक्त सुसंगतता फक्त संपूर्ण रक्तासाठी आहे. अंतिम निर्णय डॉक्टर किंवा रक्तपेढी घेईल.</string>
+    <string name="cooldown_rule_note">प्रतीक्षा नियम: रक्तदानादरम्यान पुरुष दात्यांनी 90 दिवस आणि महिला दात्यांनी 120 दिवस प्रतीक्षा करावी.</string>
+    <string name="eligibility_final_note">टीप: दात्याच्या पात्रतेचा अंतिम निर्णय रक्तपेढी किंवा रुग्णालयाचा असतो.</string>
+
+    <!-- Share Request Template -->
+    <string name="share_request_template">तातडीची रक्ताची गरज: %1$s, %2$d युनिट, %3$s. रुग्णालय: %4$s, %5$s. प्रतिसाद देण्यासाठी LifeLink अ‍ॅप उघडा.</string>
+
+    <!-- Donation Badges -->
+    <string name="my_badges_title">माझे बॅजेस</string>
+    <string name="donations_count_format">%1$d दाने</string>
+    <string name="badge_progress_format">%2$s अनलॉक करण्यासाठी आणखी %1$d दान आवश्यक</string>
+    <string name="badge_all_unlocked">तुम्ही सर्व बॅजेस अनलॉक केले आहेत. जीव वाचवल्याबद्दल धन्यवाद!</string>
+    <string name="badge_congrats_title">नवीन बॅज अनलॉक झाला!</string>
+    <string name="badge_congrats_message">तुम्ही \'%1$s\' बॅज मिळवला!</string>
+    <string name="badge_requirement_format">%1$d दान आवश्यक.</string>
+    <string name="badge_status_earned">स्थिती: अनलॉक</string>
+    <string name="badge_status_locked">स्थिती: लॉक</string>
+    <string name="ok">ठीक आहे</string>
+
+    <!-- Blood Banks & Helplines Directory -->
+    <string name="blood_banks_title">रक्तपेढ्या आणि हेल्पलाईन</string>
+    <string name="blood_banks_subtitle">ऑफलाइन निर्देशिका आणि अधिकृत उपलब्धता पोर्टल</string>
+    <string name="eraktkosh_title">ऑनलाइन रक्त उपलब्धता (e-RaktKosh)</string>
+    <string name="eraktkosh_subtitle">eraktkosh.in वर सरकारी रक्त साठा पहा</string>
+    <string name="eraktkosh_url">https://www.eraktkosh.in</string>
+    <string name="blood_banks_search_hint">नाव, शहर किंवा जिल्ह्यानुसार शोधा</string>
+    <string name="blood_banks_disclaimer">उपलब्धता आणि संपर्क तपशील बदलू शकतात. कृपया रक्तपेढीशी खात्री करा.</string>
+    <string name="blood_banks_empty">कोणतीही नोंद आढळली नाही</string>
+    <string name="blood_banks_no_browser">e-RaktKosh उघडण्यासाठी ब्राउझर अ‍ॅप सापडला नाही.</string>
+    <string name="donor_empty_contact_bank">कोणतेही दाते सापडले नाहीत. रक्तपेढीशी संपर्क साधा</string>
+    <string name="call">कॉल करा</string>
+    <string name="directions">दिशानिर्देश</string>
+    <string name="filter_all">सर्व</string>
+    <string name="filter_blood_bank">रक्तपेढी</string>
+    <string name="filter_hospital">रुग्णालय</string>
+    <string name="filter_helpline">हेल्पलाईन</string>
+
+    <!-- Email Verification -->
+    <string name="verify_email_title">तुमचा ईमेल पडताळा</string>
+    <string name="verify_email_body">%1$s वर पडताळणी लिंक पाठवली आहे. ती उघडा, नंतर परत येऊन खाली टॅप करा.</string>
+    <string name="verify_email_spam_hint">ईमेल दिसत नसल्यास तुमचा स्पॅम किंवा जंक फोल्डर तपासा.</string>
+    <string name="btn_i_have_verified">मी पडताळणी केली आहे</string>
+    <string name="btn_resend_email">ईमेल पुन्हा पाठवा</string>
+    <string name="btn_resend_cooldown">%1$d सेकंदात पुन्हा पाठवा</string>
+    <string name="btn_logout">लॉग आउट</string>
+    <string name="verify_not_yet">अद्याप पडताळले नाही. कृपया आधी ईमेलमधील लिंकवर क्लिक करा.</string>
+    <string name="verify_success">ईमेल पडताळला! LifeLink मध्ये स्वागत आहे.</string>
+    <string name="verify_sent">पडताळणी ईमेल पाठवला. इनबॉक्स पहा.</string>
+    <string name="verify_required_message">कृपया आधी तुमचा ईमेल पडताळा</string>
+    <string name="verify_now">ईमेल पडताळा</string>
+
+    <!-- Delete Account -->
+    <string name="btn_delete_account">माझे खाते हटवा</string>
+    <string name="delete_account_title">खाते हटवा</string>
+    <string name="delete_account_confirm_message">यामुळे तुमचे प्रोफाइल, दान इतिहास आणि खाजगी संपर्क तपशील कायमचे हटवले जातील आणि तुमच्या खुल्या विनंत्या रद्द होतील. हे पूर्ववत करता येणार नाही.</string>
+    <string name="delete_account_password_hint">खात्री करण्यासाठी पासवर्ड टाका</string>
+    <string name="delete_account_password_required">कृपया तुमचा पासवर्ड टाका.</string>
+    <string name="delete_account_btn_confirm">कायमचे हटवा</string>
+    <string name="delete_account_success">तुमचे खाते हटवले गेले आहे.</string>
+    <string name="cancel">रद्द करा</string>
+
+    <!-- Offline / Network -->
+    <string name="error_no_internet_action">या कृतीसाठी इंटरनेट कनेक्शन आवश्यक आहे</string>
+    <string name="retry">पुन्हा प्रयत्न करा</string>
+
+    <!-- Home -->
+    <string name="home_welcome_name">स्वागत आहे, %1$s</string>
+    <string name="home_welcome_default">स्वागत आहे</string>
+    <string name="home_search_area_label">शोध क्षेत्र</string>
+    <string name="home_select_area">क्षेत्र निवडा</string>
+    <string name="home_change_area">बदला</string>
+    <string name="blood_banks_near_location">%1$s जवळील रक्तपेढ्या</string>
+    <string name="blood_banks_find_nearby_maps">जवळच्या रक्तपेढ्या शोधा</string>
+    <string name="blood_banks_find_nearby_maps_sub">तुमच्या अचूक स्थानाजवळील रक्तपेढ्या Maps मध्ये उघडा</string>
+
+    <!-- Phase A -->
+    <string name="donation_waiting_confirmation">तुमच्या दानाची पुष्टी करण्यासाठी %1$s ची प्रतीक्षा आहे.</string>
+    <string name="donation_finalize_countdown">प्रतिसाद न मिळाल्यास तुम्ही %1$d तासांत अंतिम करू शकता.</string>
+    <string name="btn_self_confirm_donation">पुष्टीशिवाय अंतिम करा</string>
+    <string name="self_confirm_dialog_title">दान अंतिम करायचे?</string>
+    <string name="self_confirm_dialog_message">हे दान नोंदवून 72 तासांपेक्षा जास्त वेळ झाला आहे. इतिहासात नोंदवण्यासाठी आत्ता अंतिम करायचे?</string>
+    <string name="requester_confirm_question">%1$s यांनी रक्तदान केल्याचे सांगितले आहे. ते झाले का?</string>
+    <string name="btn_yes_confirm">होय, पुष्टी करा</string>
+    <string name="btn_no_did_not_happen">नाही, असे झाले नाही</string>
+    <string name="confirm_donation_dialog_title">दानाची पुष्टी करायची?</string>
+    <string name="confirm_donation_dialog_message">पुष्टी केल्याने ही विनंती पूर्ण होईल आणि दात्याला श्रेय मिळेल.</string>
+    <string name="dispute_donation_dialog_title">दान झाले नाही का?</string>
+    <string name="dispute_donation_dialog_message">यामुळे विनंती पुन्हा स्वीकारलेल्या स्थितीत येईल.</string>
+    <string name="report_donation_dialog_title">दान नोंदवायचे?</string>
+    <string name="report_donation_dialog_message">तुम्ही दान केल्याची पुष्टी करण्यासाठी विनंतीकर्त्याला विचारले जाईल. पुष्टीनंतरच प्रतीक्षा काळ आणि बॅज सुरू होतील.</string>
+    <string name="timeline_title">विनंती टाइमलाइन</string>
+    <string name="timeline_self_confirmed">स्वयं-पुष्ट</string>
+    <string name="home_summary_title">जवळच्या विनंत्यांचा सारांश</string>
+    <string name="home_summary_matching_format">%2$d किमीमध्ये %1$d खुल्या विनंत्या तुमच्याशी जुळतात</string>
+    <string name="home_summary_no_matching">%1$d किमीमध्ये जुळणाऱ्या विनंत्या नाहीत</string>
+    <string name="home_summary_no_location">जवळच्या विनंत्या पाहण्यासाठी तुमचे स्थान जोडा</string>
+    <string name="home_summary_eligible">रक्तदानासाठी पात्र</string>
+    <string name="home_summary_cooldown_format">तुम्ही %1$s रोजी पुन्हा दान करू शकता</string>
+    <string name="home_summary_tap_hint">सर्व विनंत्या पाहण्यासाठी टॅप करा</string>
+    <string name="btn_need_blood_now">आत्ता रक्त हवे आहे</string>
+    <string name="need_blood_pick_group_title">कोणता रक्तगट हवा आहे?</string>
+
+    <!-- Phase B -->
+    <string name="alerts_channel_name">जुळणाऱ्या रक्त विनंत्या</string>
+    <string name="alerts_channel_desc">तुमच्या जतन केलेल्या क्षेत्राजवळील रक्त विनंत्यांसाठी नियतकालिक स्थानिक सूचना</string>
+    <string name="alerts_switch_title">जवळच्या विनंती सूचना</string>
+    <string name="alerts_switch_summary">इंटरनेट असताना सुमारे दर 30 मिनिटांनी तपासते. फोनच्या बॅटरी सेटिंग्जमुळे सूचना उशिरा येऊ शकतात.</string>
+    <string name="alerts_permission_rationale_title">सूचनांना अनुमती द्या</string>
+    <string name="alerts_permission_rationale_body">जवळ जुळणारी रक्त विनंती आढळल्यास कळवण्यासाठी LifeLink ला सूचना परवानगी आवश्यक आहे.</string>
+    <string name="alerts_permission_settings_body">सूचना परवानगी नाकारली गेली. LifeLink साठी सूचना सुरू करण्यासाठी अ‍ॅप सेटिंग्ज उघडा.</string>
+    <string name="alerts_open_settings">अ‍ॅप सेटिंग्ज</string>
+    <string name="alerts_enabled_toast">जवळच्या विनंती सूचना सुरू केल्या</string>
+    <string name="alerts_disabled_toast">जवळच्या विनंती सूचना बंद केल्या</string>
+    <string name="alerts_notification_title_one">तुमच्या जवळ 1 नवीन रक्त विनंती</string>
+    <string name="alerts_notification_title_many">तुमच्या जवळ %1$d नवीन रक्त विनंत्या</string>
+
+    <!-- Phase C -->
+    <string name="admin_menu_review_reports">प्रशासक: अहवाल तपासा</string>
+    <string name="admin_reports_title">अहवाल तपासा</string>
+    <string name="admin_filter_open">खुले</string>
+    <string name="admin_filter_reviewed">तपासलेले</string>
+    <string name="admin_btn_view_target">लक्ष्य पहा</string>
+    <string name="admin_btn_mark_reviewed">तपासलेले चिन्हांकित करा</string>
+    <string name="admin_reports_empty">या श्रेणीत कोणतेही अहवाल नाहीत.</string>
+    <string name="admin_report_marked_reviewed">अहवाल तपासलेला म्हणून चिन्हांकित केला.</string>
+    <string name="admin_report_missing_target">या अहवालाशी कोणताही लक्ष्य ID जोडलेला नाही.</string>
+    <string name="admin_limitation_note">टीप: अ‍ॅपमधून खाती हटवता येत नाहीत. खाते काढण्यासाठी Firebase Console वापरा.</string>
+
+    <!-- Phase D1 -->
+    <string name="btn_share_certificate">प्रमाणपत्र शेअर करा</string>
+    <string name="cert_title">प्रशंसा प्रमाणपत्र</string>
+    <string name="cert_presented_to">अभिमानाने प्रदान केले</string>
+    <string name="cert_body_line1">उदारपणे रक्तदान करून जीव वाचवण्यास मदत केल्याबद्दल.</string>
+    <string name="cert_hospital_line">रुग्णालय: %1$s</string>
+    <string name="cert_date_line">दिनांक: %1$s</string>
+    <string name="cert_self_recorded_note">स्वयं-नोंदवलेले आभार प्रमाणपत्र. अधिकृत वैद्यकीय नोंद नाही.</string>
+    <string name="cert_share_no_app">हे प्रमाणपत्र शेअर करण्यासाठी कोणताही अ‍ॅप सापडला नाही.</string>
+    <string name="cert_share_error">प्रमाणपत्र तयार होऊ शकले नाही. कृपया पुन्हा प्रयत्न करा.</string>
+
+    <!-- Phase D2 -->
+    <string name="settings_language_title">भाषा</string>
+    <string name="settings_language_subtitle">तुमची पसंतीची अ‍ॅप भाषा निवडा</string>
+    <string name="lang_system">सिस्टम डीफॉल्ट</string>
+    <string name="lang_english">English</string>
+    <string name="lang_kannada">ಕನ್ನಡ (Kannada)</string>
+    <string name="lang_hindi">हिन्दी (Hindi)</string>
+    <string name="lang_telugu">తెలుగు (Telugu)</string>
+    <string name="lang_tamil">தமிழ் (Tamil)</string>
+    <string name="lang_malayalam">മലയാളം (Malayalam)</string>
+    <string name="lang_marathi">मराठी (Marathi)</string>
+    <string name="lang_bengali">বাংলা (Bengali)</string>
+    <string name="lang_gujarati">ગુજરાતી (Gujarati)</string>
+
+    <!-- Phase D3 -->
+    <string name="demand_insights_title">तुमच्या जवळील रक्ताची मागणी</string>
+    <string name="demand_insights_subtitle">तुमच्या जतन केलेल्या स्थानाच्या 25 किमीमध्ये मागील 30 दिवस</string>
+    <string name="demand_no_location">तुमच्या जवळील रक्ताची मागणी पाहण्यासाठी प्रोफाइलमध्ये स्थान जोडा.</string>
+    <string name="demand_set_location_btn">प्रोफाइलवर जा</string>
+    <string name="demand_empty">मागील 30 दिवसांत तुमच्या जवळ कोणत्याही विनंत्या नोंदवल्या गेल्या नाहीत.</string>
+    <string name="demand_total_label">एकूण विनंत्या (30 दिवस)</string>
+    <string name="demand_urgent_share_label">गंभीर / तातडीचा वाटा</string>
+    <string name="demand_by_group_title">रक्तगटानुसार विनंत्या</string>
+    <string name="demand_disclaimer">केवळ LifeLink मध्ये पोस्ट केलेल्या विनंत्यांवर आधारित.</string>
+
+    <!-- Phase D4 -->
+    <string name="onboarding_skip">वगळा</string>
+    <string name="onboarding_next">पुढे</string>
+    <string name="onboarding_get_started">सुरू करा</string>
+    <string name="onboarding_slide1_title">जवळचे दाते शोधा</string>
+    <string name="onboarding_slide1_body">रक्तगट आणि अंतरानुसार काही सेकंदांत जवळचे सुसंगत रक्तदाते शोधा.</string>
+    <string name="onboarding_slide2_title">तुमचा फोन नंबर खाजगी राहतो</string>
+    <string name="onboarding_slide2_body">पडताळलेल्या दात्याने तुमची विनंती स्वीकारेपर्यंत संपर्क तपशील लपलेले राहतात.</string>
+    <string name="onboarding_slide3_title">दान नियम दात्यांना सुरक्षित ठेवतात</string>
+    <string name="onboarding_slide3_body">रक्त सुसंगतता आणि 90/120-दिवसांची प्रतीक्षा तपासणी प्रत्येक दात्याचे रक्षण करते.</string>
+</resources>

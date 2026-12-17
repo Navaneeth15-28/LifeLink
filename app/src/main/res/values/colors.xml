@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Medical Crimson Palette (Light Mode) -->
+    <color name="primary_red">#E52B2B</color>
+    <color name="on_primary_white">#FFFFFF</color>
+    <color name="primary_container_pink">#FFEBEE</color>
+    <color name="on_primary_container_dark_red">#5F0A0A</color>
+
+    <!-- Secondary Medical Slate Palette -->
+    <color name="secondary_slate">#455A64</color>
+    <color name="on_secondary_white">#FFFFFF</color>
+    <color name="secondary_container">#ECEFF1</color>
+    <color name="on_secondary_container">#1C313A</color>
+
+    <!-- Light Surfaces (Clean Crisp White) -->
+    <color name="background_light">#FFFFFF</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="on_surface_dark">#1A1C1E</color>
+    <color name="on_surface_variant_grey">#5C6268</color>
+    <color name="outline_grey">#C4C7CC</color>
+
+    <!-- Dark Mode Colors (Clean Charcoal-Slate) -->
+    <color name="primary_red_dark">#FF8A80</color>
+    <color name="on_primary_dark">#5F0A0A</color>
+    <color name="primary_container_dark">#8E0000</color>
+    <color name="on_primary_container_light">#FFEBEE</color>
+    <color name="background_dark">#111317</color>
+    <color name="surface_dark">#1B1E24</color>
+    <color name="on_surface_light">#E6E8EC</color>
+
+    <!-- Urgency & Availability Badge Colors -->
+    <color name="urgency_normal_green">#2E7D32</color>
+    <color name="urgency_normal_bg">#E8F5E9</color>
+    <color name="urgency_urgent_orange">#EF6C00</color>
+    <color name="urgency_urgent_bg">#FFF3E0</color>
+    <color name="urgency_critical_red">#C62828</color>
+    <color name="urgency_critical_bg">#FFEBEE</color>
+
+    <color name="status_available_green">#2E7D32</color>
+    <color name="status_unavailable_grey">#757575</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- White blood drop centered in the adaptive icon safe zone -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,26 C54,26 35,48.5 35,61.5 C35,72 43.5,80.5 54,80.5 C64.5,80.5 73,72 73,61.5 C73,48.5 54,26 54,26 Z" />
+    <!-- Crisp crimson medical cross inside the blood drop -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M51.5,52 H56.5 V58.5 H63 V63.5 H56.5 V70 H51.5 V63.5 H45 V58.5 H51.5 Z" />
+</vector>

@@ -1,0 +1,169 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function verified() {
+      return signedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isAdmin() {
+      return signedIn() && exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+
+    // ---------- ADMINS ----------
+    match /admins/{uid} {
+      // Only the owner can check their own admin document; no writes from the app.
+      allow get: if signedIn() && request.auth.uid == uid;
+      allow list, write: if false;
+    }
+
+    // ---------- USERS ----------
+    match /users/{uid} {
+      // Any signed-in user can read public donor profiles (no phone, email, or age stored here).
+      allow read: if signedIn();
+
+      // Only the owner can create their profile.
+      allow create: if signedIn() && request.auth.uid == uid;
+
+      // Owner-only updates:
+      // - lastDonationDate may never decrease and may not be > 1 day ahead of server time.
+      // - If totalDonations or lastDonationRequestId is touched, require +1 increment backed by a donations/{requestId} doc.
+      allow update: if signedIn()
+        && request.auth.uid == uid
+        && request.resource.data.get('lastDonationDate', 0) >= resource.data.get('lastDonationDate', 0)
+        && request.resource.data.get('lastDonationDate', 0) <= request.time.toMillis() + 86400000
+        && (
+          !request.resource.data.diff(resource.data).affectedKeys().hasAny(['totalDonations', 'lastDonationRequestId'])
+          || (
+            request.resource.data.totalDonations == resource.data.get('totalDonations', 0) + 1
+            && existsAfter(/databases/$(database)/documents/donations/$(request.resource.data.lastDonationRequestId))
+            && getAfter(/databases/$(database)/documents/donations/$(request.resource.data.lastDonationRequestId)).data.donorId == request.auth.uid
+          )
+        );
+
+      allow delete: if signedIn() && request.auth.uid == uid;
+
+      // Private personal info (phone, email, age): only the owner can read or write it.
+      match /private/{doc} {
+        allow read, write: if signedIn() && request.auth.uid == uid;
+      }
+    }
+
+    // ---------- REQUESTS ----------
+    match /requests/{requestId} {
+      allow read: if signedIn();
+
+      // Create: verified user must be the requester and status must start as Pending.
+      allow create: if verified()
+        && request.resource.data.requesterId == request.auth.uid
+        && request.resource.data.status == 'Pending';
+
+      allow update: if signedIn() && (
+
+        // 1. Requester cancels Pending or Accepted request.
+        (resource.data.requesterId == request.auth.uid
+          && (resource.data.status == 'Pending' || resource.data.status == 'Accepted')
+          && request.resource.data.status == 'Cancelled'
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'cancelledAt']))
+
+        // 2. Another verified user accepts a Pending request (never your own).
+        || (verified()
+          && resource.data.status == 'Pending'
+          && resource.data.requesterId != request.auth.uid
+          && request.resource.data.status == 'Accepted'
+          && request.resource.data.acceptedBy == request.auth.uid
+          && request.resource.data.diff(resource.data).affectedKeys()
+               .hasOnly(['status', 'acceptedBy', 'acceptedByName', 'acceptedAt']))
+
+        // 3. The donor who accepted withdraws (Accepted -> Pending, clears acceptedBy & acceptedAt).
+        || (resource.data.status == 'Accepted'
+          && resource.data.acceptedBy == request.auth.uid
+          && request.resource.data.status == 'Pending'
+          && request.resource.data.acceptedBy == ''
+          && request.resource.data.acceptedByName == ''
+          && request.resource.data.acceptedAt == 0
+          && request.resource.data.diff(resource.data).affectedKeys()
+               .hasOnly(['status', 'acceptedBy', 'acceptedByName', 'acceptedAt']))
+
+        // 4. The accepted donor reports they donated (Accepted -> Donated).
+        || (verified()
+          && resource.data.status == 'Accepted'
+          && resource.data.acceptedBy == request.auth.uid
+          && request.resource.data.status == 'Donated'
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'donatedAt']))
+
+        // 5. The requester confirms the donation happened (Donated -> Fulfilled).
+        || (resource.data.status == 'Donated'
+          && resource.data.requesterId == request.auth.uid
+          && request.resource.data.status == 'Fulfilled'
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'fulfilledAt']))
+
+        // 6. The requester disputes the donation (Donated -> Accepted, resets donatedAt = 0).
+        || (resource.data.status == 'Donated'
+          && resource.data.requesterId == request.auth.uid
+          && request.resource.data.status == 'Accepted'
+          && request.resource.data.donatedAt == 0
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'donatedAt']))
+
+        // 7. The accepted donor self-confirms after > 72 hours (Donated -> Fulfilled, selfConfirmed = true).
+        || (verified()
+          && resource.data.status == 'Donated'
+          && resource.data.acceptedBy == request.auth.uid
+          && request.resource.data.status == 'Fulfilled'
+          && request.resource.data.selfConfirmed == true
+          && request.time.toMillis() > resource.data.donatedAt + 259200000
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'fulfilledAt', 'selfConfirmed']))
+      );
+
+      allow delete: if false;
+
+      // Requester's phone: written once at creation by verified requester, read only by requester or accepted donor.
+      match /private/requesterContact {
+        allow create: if verified()
+          && getAfter(/databases/$(database)/documents/requests/$(requestId)).data.requesterId == request.auth.uid;
+        allow read: if signedIn() && (
+          get(/databases/$(database)/documents/requests/$(requestId)).data.requesterId == request.auth.uid
+          || get(/databases/$(database)/documents/requests/$(requestId)).data.acceptedBy == request.auth.uid);
+      }
+
+      // Donor's phone: written on Accept by verified donor, deleted on Withdraw, read only by requester or accepted donor.
+      match /private/donorContact {
+        allow create: if verified()
+          && getAfter(/databases/$(database)/documents/requests/$(requestId)).data.acceptedBy == request.auth.uid
+          && getAfter(/databases/$(database)/documents/requests/$(requestId)).data.status == 'Accepted';
+        allow read: if signedIn() && (
+          get(/databases/$(database)/documents/requests/$(requestId)).data.requesterId == request.auth.uid
+          || get(/databases/$(database)/documents/requests/$(requestId)).data.acceptedBy == request.auth.uid);
+        allow delete: if signedIn()
+          && get(/databases/$(database)/documents/requests/$(requestId)).data.acceptedBy == request.auth.uid;
+      }
+    }
+
+    // ---------- DONATIONS ----------
+    match /donations/{requestId} {
+      allow create: if verified()
+        && request.resource.data.donorId == request.auth.uid
+        && get(/databases/$(database)/documents/requests/$(requestId)).data.status == 'Fulfilled'
+        && get(/databases/$(database)/documents/requests/$(requestId)).data.acceptedBy == request.auth.uid;
+      allow read: if signedIn() && resource.data.donorId == request.auth.uid;
+      allow update: if false;
+      allow delete: if signedIn() && resource.data.donorId == request.auth.uid;
+    }
+
+    // ---------- REPORTS ----------
+    match /reports/{id} {
+      allow create: if signedIn()
+        && request.resource.data.reporterId == request.auth.uid
+        && request.resource.data.status == 'Open';
+      allow read: if isAdmin();
+      allow update: if isAdmin()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'reviewedAt', 'reviewedBy'])
+        && request.resource.data.reviewedBy == request.auth.uid;
+      allow delete: if false;
+    }
+  }
+}

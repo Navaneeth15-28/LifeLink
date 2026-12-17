@@ -1,0 +1,190 @@
+<resources>
+    <string name="app_name">LifeLink</string>
+    <string name="tagline">Connecting Blood Donors, Saving Lives</string>
+
+    <!-- Bottom Navigation Titles -->
+    <string name="nav_home">Home</string>
+    <string name="nav_all_requests">All Requests</string>
+    <string name="nav_my_requests">My Requests</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Medical Disclaimer, Privacy & About Strings -->
+    <string name="medical_disclaimer_title">Medical Disclaimer &amp; Privacy</string>
+    <string name="medical_disclaimer_body">LifeLink only connects people. It does not provide medical screening, advice or verification.</string>
+    <string name="privacy_phone_email_age">Phone numbers are shown only after a donor accepts a request. Email and age are never shown to other users.</string>
+    <string name="privacy_disclaimer_body">If the user agrees, only an approximate location (about 1 km) is stored and used to find nearby donors. Exact location is never stored or shown.</string>
+    <string name="compatibility_whole_blood_note">Blood compatibility shown is for whole blood. A doctor or blood bank makes the final decision.</string>
+    <string name="cooldown_rule_note">Cooldown rule: male donors wait 90 days, female donors wait 120 days between donations.</string>
+    <string name="eligibility_final_note">Note: The final decision on donor eligibility belongs to the blood bank or hospital.</string>
+
+    <!-- Share Request Template (no phone, no exact coordinates, no patient full name) -->
+    <string name="share_request_template">Urgent blood needed: %1$s, %2$d unit(s), %3$s. Hospital: %4$s, %5$s. Please open the LifeLink app to respond.</string>
+
+    <!-- Donation Badges -->
+    <string name="my_badges_title">My Badges</string>
+    <string name="donations_count_format">%1$d donations</string>
+    <string name="badge_progress_format">%1$d more donation(s) to unlock %2$s</string>
+    <string name="badge_all_unlocked">You unlocked every badge. Thank you for saving lives!</string>
+    <string name="badge_congrats_title">New Badge Unlocked!</string>
+    <string name="badge_congrats_message">You earned the \'%1$s\' badge!</string>
+    <string name="badge_requirement_format">Requires %1$d donation(s).</string>
+    <string name="badge_status_earned">Status: Unlocked</string>
+    <string name="badge_status_locked">Status: Locked</string>
+    <string name="ok">OK</string>
+
+    <!-- Blood Banks & Helplines Directory -->
+    <string name="blood_banks_title">Blood Banks &amp; Helplines</string>
+    <string name="blood_banks_subtitle">Offline directory &amp; official availability portal</string>
+    <string name="eraktkosh_title">Online blood availability (e-RaktKosh)</string>
+    <string name="eraktkosh_subtitle">Check live government blood stock at eraktkosh.in</string>
+    <string name="eraktkosh_url">https://www.eraktkosh.in</string>
+    <string name="blood_banks_search_hint">Search by name, town, or district</string>
+    <string name="blood_banks_disclaimer">Availability and contact details can change. Please confirm with the blood bank.</string>
+    <string name="blood_banks_empty">No entries found</string>
+    <string name="blood_banks_no_browser">No browser app found to open e-RaktKosh.</string>
+    <string name="donor_empty_contact_bank">No donors found. Contact a blood bank</string>
+    <string name="call">Call</string>
+    <string name="directions">Directions</string>
+    <string name="filter_all">All</string>
+    <string name="filter_blood_bank">Blood Bank</string>
+    <string name="filter_hospital">Hospital</string>
+    <string name="filter_helpline">Helpline</string>
+
+    <!-- Email Verification -->
+    <string name="verify_email_title">Verify Your Email</string>
+    <string name="verify_email_body">We sent a verification link to %1$s. Open it, then come back and tap below.</string>
+    <string name="verify_email_spam_hint">Check your spam or junk folder if you do not see the email.</string>
+    <string name="btn_i_have_verified">I have verified</string>
+    <string name="btn_resend_email">Resend email</string>
+    <string name="btn_resend_cooldown">Resend in %1$ds</string>
+    <string name="btn_logout">Log out</string>
+    <string name="verify_not_yet">Not verified yet. Please click the link in your email first.</string>
+    <string name="verify_success">Email verified! Welcome to LifeLink.</string>
+    <string name="verify_sent">Verification email sent. Check your inbox.</string>
+    <string name="verify_required_message">Please verify your email first</string>
+    <string name="verify_now">Verify Email</string>
+
+    <!-- Delete Account -->
+    <string name="btn_delete_account">Delete my account</string>
+    <string name="delete_account_title">Delete Account</string>
+    <string name="delete_account_confirm_message">This will permanently delete your profile, donation history, and private contact details, and cancel any open requests you posted. This cannot be undone.</string>
+    <string name="delete_account_password_hint">Enter your password to confirm</string>
+    <string name="delete_account_password_required">Please enter your password.</string>
+    <string name="delete_account_btn_confirm">Delete Forever</string>
+    <string name="delete_account_success">Your account has been deleted.</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Offline / Network -->
+    <string name="error_no_internet_action">You need an internet connection for this action</string>
+    <string name="retry">Retry</string>
+
+    <!-- Home -->
+    <string name="home_welcome_name">Welcome, %1$s</string>
+    <string name="home_welcome_default">Welcome</string>
+    <string name="home_search_area_label">Search area</string>
+    <string name="home_select_area">Select area</string>
+    <string name="home_change_area">Change</string>
+    <string name="blood_banks_near_location">Blood banks near %1$s</string>
+    <string name="blood_banks_find_nearby_maps">Find blood banks near you</string>
+    <string name="blood_banks_find_nearby_maps_sub">Open nearby blood banks at your exact location in Maps</string>
+
+    <!-- Phase A: Two-Sided Confirmation, Timeline, Home Summary & Emergency Shortcut -->
+    <string name="donation_waiting_confirmation">Waiting for %1$s to confirm your donation.</string>
+    <string name="donation_finalize_countdown">You can finalize in %1$d hour(s) if there is no response.</string>
+    <string name="btn_self_confirm_donation">Finalize without confirmation</string>
+    <string name="self_confirm_dialog_title">Finalize Donation?</string>
+    <string name="self_confirm_dialog_message">More than 72 hours have passed since you reported this donation. Finalize it now to record it in your history?</string>
+    <string name="requester_confirm_question">%1$s says they donated. Did it happen?</string>
+    <string name="btn_yes_confirm">Yes, confirm</string>
+    <string name="btn_no_did_not_happen">No, it didn\'t happen</string>
+    <string name="confirm_donation_dialog_title">Confirm Donation?</string>
+    <string name="confirm_donation_dialog_message">Confirming marks this request Fulfilled and credits the donor.</string>
+    <string name="dispute_donation_dialog_title">Donation Did Not Happen?</string>
+    <string name="dispute_donation_dialog_message">This will return the request to Accepted status so the donor can still complete it or withdraw.</string>
+    <string name="report_donation_dialog_title">Report Donation?</string>
+    <string name="report_donation_dialog_message">The requester will be asked to confirm that you donated. Your cooldown and badge start once confirmed.</string>
+    <string name="timeline_title">Request Timeline</string>
+    <string name="timeline_self_confirmed">Self-confirmed</string>
+    <string name="home_summary_title">Nearby Requests Summary</string>
+    <string name="home_summary_matching_format">%1$d open request(s) match you within %2$d km</string>
+    <string name="home_summary_no_matching">No matching open requests within %1$d km</string>
+    <string name="home_summary_no_location">Add your location to see requests near you</string>
+    <string name="home_summary_eligible">Eligible to donate</string>
+    <string name="home_summary_cooldown_format">You can donate again on %1$s</string>
+    <string name="home_summary_tap_hint">Tap to view All Requests</string>
+    <string name="btn_need_blood_now">Need Blood Now</string>
+    <string name="need_blood_pick_group_title">Which blood group is needed?</string>
+
+    <!-- Phase B: Local Alerts -->
+    <string name="alerts_channel_name">Matching Blood Requests</string>
+    <string name="alerts_channel_desc">Periodic local alerts for matching blood requests near your saved area</string>
+    <string name="alerts_switch_title">Nearby request alerts</string>
+    <string name="alerts_switch_summary">Checks every 30 minutes or so while you have internet. Alerts can be delayed by your phone\'s battery settings.</string>
+    <string name="alerts_permission_rationale_title">Allow Notifications</string>
+    <string name="alerts_permission_rationale_body">LifeLink needs notification permission to alert you when a matching blood request is found near your area.</string>
+    <string name="alerts_permission_settings_body">Notification permission was denied. Open App Settings to enable notifications for LifeLink.</string>
+    <string name="alerts_open_settings">App Settings</string>
+    <string name="alerts_enabled_toast">Nearby request alerts enabled</string>
+    <string name="alerts_disabled_toast">Nearby request alerts turned off</string>
+    <string name="alerts_notification_title_one">1 new blood request near you</string>
+    <string name="alerts_notification_title_many">%1$d new blood requests near you</string>
+
+    <!-- Phase C: Admin Report Review -->
+    <string name="admin_menu_review_reports">Admin: Review reports</string>
+    <string name="admin_reports_title">Review Reports</string>
+    <string name="admin_filter_open">Open</string>
+    <string name="admin_filter_reviewed">Reviewed</string>
+    <string name="admin_btn_view_target">View target</string>
+    <string name="admin_btn_mark_reviewed">Mark reviewed</string>
+    <string name="admin_reports_empty">No reports in this category.</string>
+    <string name="admin_report_marked_reviewed">Report marked as reviewed.</string>
+    <string name="admin_report_missing_target">No target ID is linked to this report.</string>
+    <string name="admin_limitation_note">Note: Accounts cannot be deleted from inside the app. Use Firebase Console if an account needs removal.</string>
+
+    <!-- Phase D1: Thank-You Certificate -->
+    <string name="btn_share_certificate">Share certificate</string>
+    <string name="cert_title">Certificate of Appreciation</string>
+    <string name="cert_presented_to">Proudly presented to</string>
+    <string name="cert_body_line1">For generously donating blood and helping save a life.</string>
+    <string name="cert_hospital_line">Hospital: %1$s</string>
+    <string name="cert_date_line">Date: %1$s</string>
+    <string name="cert_self_recorded_note">Self-recorded thank-you certificate. Not an official medical record.</string>
+    <string name="cert_share_no_app">No app found to share this certificate.</string>
+    <string name="cert_share_error">Could not create certificate. Please try again.</string>
+
+    <!-- Phase D2: Language Chooser -->
+    <string name="settings_language_title">Language</string>
+    <string name="settings_language_subtitle">Choose your preferred app language</string>
+    <string name="lang_system">System default</string>
+    <string name="lang_english">English</string>
+    <string name="lang_kannada">ಕನ್ನಡ (Kannada)</string>
+    <string name="lang_hindi">हिन्दी (Hindi)</string>
+    <string name="lang_telugu">తెలుగు (Telugu)</string>
+    <string name="lang_tamil">தமிழ் (Tamil)</string>
+    <string name="lang_malayalam">മലയാളം (Malayalam)</string>
+    <string name="lang_marathi">मराठी (Marathi)</string>
+    <string name="lang_bengali">বাংলা (Bengali)</string>
+    <string name="lang_gujarati">ગુજરાતી (Gujarati)</string>
+
+    <!-- Phase D3: Demand Insights -->
+    <string name="demand_insights_title">Blood demand near you</string>
+    <string name="demand_insights_subtitle">Last 30 days within 25 km of your saved location</string>
+    <string name="demand_no_location">Add your location in Profile to see blood demand near you.</string>
+    <string name="demand_set_location_btn">Go to Profile</string>
+    <string name="demand_empty">No requests recorded near you in the last 30 days.</string>
+    <string name="demand_total_label">Total requests (30d)</string>
+    <string name="demand_urgent_share_label">Critical / Urgent share</string>
+    <string name="demand_by_group_title">Requests by blood group</string>
+    <string name="demand_disclaimer">Based on requests posted in LifeLink only.</string>
+
+    <!-- Phase D4: Onboarding -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="onboarding_slide1_title">Find donors near you</string>
+    <string name="onboarding_slide1_body">Search compatible blood donors nearby by blood group and distance in seconds.</string>
+    <string name="onboarding_slide2_title">Your phone number stays private</string>
+    <string name="onboarding_slide2_body">Contact details remain hidden until a verified donor accepts your request.</string>
+    <string name="onboarding_slide3_title">Donation rules keep donors safe</string>
+    <string name="onboarding_slide3_body">Built-in whole-blood compatibility and 90/120-day cooldown checks protect every donor.</string>
+</resources>

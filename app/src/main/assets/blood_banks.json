@@ -1,0 +1,62 @@
+[
+  {
+    "name": "SAMPLE - Central Blood Bank (Replace with verified entry)",
+    "type": "Blood Bank",
+    "town": "Bengaluru",
+    "district": "Bengaluru Urban",
+    "state": "Karnataka",
+    "address": "SAMPLE ADDRESS - Replace before release",
+    "phone": "",
+    "note": "Sample entry. Replace with verified local blood bank details.",
+    "latitude": 12.9716,
+    "longitude": 77.5946
+  },
+  {
+    "name": "SAMPLE - District Government Hospital Blood Centre",
+    "type": "Hospital",
+    "town": "Mysuru",
+    "district": "Mysuru",
+    "state": "Karnataka",
+    "address": "SAMPLE ADDRESS - Replace before release",
+    "phone": "",
+    "note": "Sample entry. Verify 24x7 availability before adding phone.",
+    "latitude": 12.2958,
+    "longitude": 76.6394
+  },
+  {
+    "name": "SAMPLE - State Blood Helpline",
+    "type": "Helpline",
+    "town": "Bengaluru",
+    "district": "Bengaluru Urban",
+    "state": "Karnataka",
+    "address": "Toll-free / State Helpline (SAMPLE)",
+    "phone": "",
+    "note": "Sample helpline entry. Add verified helpline number.",
+    "latitude": 12.9716,
+    "longitude": 77.5946
+  },
+  {
+    "name": "SAMPLE - Regional Red Cross Blood Bank",
+    "type": "Blood Bank",
+    "town": "Mangaluru",
+    "district": "Dakshina Kannada",
+    "state": "Karnataka",
+    "address": "SAMPLE ADDRESS - Replace before release",
+    "phone": "",
+    "note": "Sample entry. Replace with verified organisation details.",
+    "latitude": 12.9141,
+    "longitude": 74.8560
+  },
+  {
+    "name": "SAMPLE - Medical College Blood Bank",
+    "type": "Hospital",
+    "town": "Hubballi",
+    "district": "Dharwad",
+    "state": "Karnataka",
+    "address": "SAMPLE ADDRESS - Replace before release",
+    "phone": "",
+    "note": "Sample entry. Replace with verified hospital blood bank.",
+    "latitude": 15.3647,
+    "longitude": 75.1240
+  }
+]

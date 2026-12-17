@@ -1,0 +1,90 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    // ---------- USERS ----------
+    match /users/{uid} {
+      // Any signed-in user can read profiles (needed for donor search). NO phone is stored here.
+      allow read: if signedIn();
+      allow create, update: if signedIn() && request.auth.uid == uid;
+      allow delete: if false;
+
+      // Phone number: only the owner can read or write it
+      match /private/{doc} {
+        allow read, write: if signedIn() && request.auth.uid == uid;
+      }
+    }
+
+    // ---------- REQUESTS ----------
+    match /requests/{requestId} {
+      allow read: if signedIn();
+
+      // Create: you must be the requester and the status must start as Pending
+      allow create: if signedIn()
+        && request.resource.data.requesterId == request.auth.uid
+        && request.resource.data.status == 'Pending';
+
+      allow update: if signedIn() && (
+
+        // 1. Requester cancels their own request
+        (resource.data.requesterId == request.auth.uid
+          && request.resource.data.status == 'Cancelled'
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status']))
+
+        // 2. Another user accepts a Pending request (never your own)
+        || (resource.data.status == 'Pending'
+          && resource.data.requesterId != request.auth.uid
+          && request.resource.data.status == 'Accepted'
+          && request.resource.data.acceptedBy == request.auth.uid
+          && request.resource.data.diff(resource.data).affectedKeys()
+               .hasOnly(['status', 'acceptedBy', 'acceptedByName']))
+
+        // 3. The donor who accepted marks it Fulfilled
+        || (resource.data.status == 'Accepted'
+          && resource.data.acceptedBy == request.auth.uid
+          && request.resource.data.status == 'Fulfilled'
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status']))
+      );
+
+      allow delete: if false;
+
+      // Requester's phone: written once when the request is created, read only by
+      // the requester or the donor who accepted
+      match /private/requesterContact {
+        allow create: if signedIn()
+          && getAfter(/databases/$(database)/documents/requests/$(requestId)).data.requesterId == request.auth.uid;
+        allow read: if signedIn() && (
+          get(/databases/$(database)/documents/requests/$(requestId)).data.requesterId == request.auth.uid
+          || get(/databases/$(database)/documents/requests/$(requestId)).data.acceptedBy == request.auth.uid);
+      }
+
+      // Donor's phone: written in the Accept transaction, read only by the requester
+      // or the donor who accepted
+      match /private/donorContact {
+        allow create: if signedIn()
+          && getAfter(/databases/$(database)/documents/requests/$(requestId)).data.acceptedBy == request.auth.uid
+          && getAfter(/databases/$(database)/documents/requests/$(requestId)).data.status == 'Accepted';
+        allow read: if signedIn() && (
+          get(/databases/$(database)/documents/requests/$(requestId)).data.requesterId == request.auth.uid
+          || get(/databases/$(database)/documents/requests/$(requestId)).data.acceptedBy == request.auth.uid);
+      }
+    }
+
+    // ---------- DONATIONS ----------
+    match /donations/{id} {
+      allow create: if signedIn() && request.resource.data.donorId == request.auth.uid;
+      allow read: if signedIn() && resource.data.donorId == request.auth.uid;
+      allow update, delete: if false;
+    }
+
+    // ---------- REPORTS ----------
+    match /reports/{id} {
+      allow create: if signedIn() && request.resource.data.reporterId == request.auth.uid;
+      allow read, update, delete: if false;
+    }
+  }
+}

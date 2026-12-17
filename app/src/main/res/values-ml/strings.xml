@@ -1,0 +1,190 @@
+<resources>
+    <string name="app_name">LifeLink</string>
+    <string name="tagline">രക്തദാതാക്കളെ ബന്ധിപ്പിക്കാം, ജീവൻ രക്ഷിക്കാം</string>
+
+    <!-- Bottom Navigation Titles -->
+    <string name="nav_home">ഹോം</string>
+    <string name="nav_all_requests">എല്ലാ അഭ്യർത്ഥനകളും</string>
+    <string name="nav_my_requests">എന്റെ അഭ്യർത്ഥനകൾ</string>
+    <string name="nav_profile">പ്രൊഫൈൽ</string>
+
+    <!-- Medical Disclaimer, Privacy & About Strings -->
+    <string name="medical_disclaimer_title">മെഡിക്കൽ നിരാകരണവും സ്വകാര്യതയും</string>
+    <string name="medical_disclaimer_body">LifeLink ആളുകളെ ബന്ധിപ്പിക്കുക മാത്രമാണ് ചെയ്യുന്നത്. ഇത് വൈദ്യപരിശോധനയോ ഉപദേശമോ സ്ഥിരീകരണമോ നൽകുന്നില്ല.</string>
+    <string name="privacy_phone_email_age">ദാതാവ് അഭ്യർത്ഥന സ്വീകരിച്ചതിന് ശേഷമേ ഫോൺ നമ്പറുകൾ കാണിക്കുകയുള്ളൂ. ഇമെയിലും പ്രായവും മറ്റ് ഉപയോക്താക്കൾക്ക് ഒരിക്കലും കാണിക്കില്ല.</string>
+    <string name="privacy_disclaimer_body">ഉപയോക്താവ് സമ്മതിച്ചാൽ, അടുത്തുള്ള ദാതാക്കളെ കണ്ടെത്താൻ ഏകദേശ സ്ഥലം (ഏകദേശം 1 കി.മീ) മാത്രമേ സംരക്ഷിക്കൂ. കൃത്യമായ സ്ഥലം ഒരിക്കലും സംരക്ഷിക്കില്ല.</string>
+    <string name="compatibility_whole_blood_note">കാണിച്ചിരിക്കുന്ന രക്ത പൊരുത്തം പൂർണ്ണ രക്തത്തിന് മാത്രമാണ്. ഡോക്ടറോ ബ്ലഡ് ബാങ്കോ അന്തിമ തീരുമാനമെടുക്കും.</string>
+    <string name="cooldown_rule_note">ഇടവേള നിയമം: രക്തദാനത്തിനിടയിൽ പുരുഷ ദാതാക്കൾ 90 ദിവസവും വനിതാ ദാതാക്കൾ 120 ദിവസവും കാത്തിരിക്കണം.</string>
+    <string name="eligibility_final_note">കുറിപ്പ്: ദാതാവിന്റെ യോഗ്യത സംബന്ധിച്ച അന്തിമ തീരുമാനം ബ്ലഡ് ബാങ്കിനോ ആശുപത്രിക്കോ ആണ്.</string>
+
+    <!-- Share Request Template -->
+    <string name="share_request_template">അടിയന്തര രക്തം ആവശ്യമുണ്ട്: %1$s, %2$d യൂണിറ്റ്, %3$s. ആശുപത്രി: %4$s, %5$s. പ്രതികരിക്കാൻ LifeLink ആപ്പ് തുറക്കുക.</string>
+
+    <!-- Donation Badges -->
+    <string name="my_badges_title">എന്റെ ബാഡ്ജുകൾ</string>
+    <string name="donations_count_format">%1$d ദാനങ്ങൾ</string>
+    <string name="badge_progress_format">%2$s അൺലോക്ക് ചെയ്യാൻ %1$d ദാനം(ങ്ങൾ) കൂടി വേണം</string>
+    <string name="badge_all_unlocked">നിങ്ങൾ എല്ലാ ബാഡ്ജുകളും അൺലോക്ക് ചെയ്തു. ജീവൻ രക്ഷിച്ചതിന് നന്ദി!</string>
+    <string name="badge_congrats_title">പുതിയ ബാഡ്ജ് അൺലോക്ക് ചെയ്തു!</string>
+    <string name="badge_congrats_message">നിങ്ങൾ \'%1$s\' ബാഡ്ജ് നേടി!</string>
+    <string name="badge_requirement_format">%1$d ദാനം(ങ്ങൾ) ആവശ്യമാണ്.</string>
+    <string name="badge_status_earned">നില: അൺലോക്ക് ചെയ്തു</string>
+    <string name="badge_status_locked">നില: ലോക്ക് ചെയ്തു</string>
+    <string name="ok">ശരി</string>
+
+    <!-- Blood Banks & Helplines Directory -->
+    <string name="blood_banks_title">ബ്ലഡ് ബാങ്കുകളും ഹെൽപ്പ്‌ലൈനുകളും</string>
+    <string name="blood_banks_subtitle">ഓഫ്‌ലൈൻ ഡയറക്ടറിയും ഔദ്യോഗിക ലഭ്യതാ പോർട്ടലും</string>
+    <string name="eraktkosh_title">ഓൺലൈൻ രക്ത ലഭ്യത (e-RaktKosh)</string>
+    <string name="eraktkosh_subtitle">eraktkosh.in വഴി സർക്കാർ രക്ത ശേഖരം പരിശോധിക്കുക</string>
+    <string name="eraktkosh_url">https://www.eraktkosh.in</string>
+    <string name="blood_banks_search_hint">പേര്, പട്ടണം അല്ലെങ്കിൽ ജില്ല പ്രകാരം തിരയുക</string>
+    <string name="blood_banks_disclaimer">ലഭ്യതയും ബന്ധപ്പെടാനുള്ള വിവരങ്ങളും മാറിയേക്കാം. ബ്ലഡ് ബാങ്കുമായി ഉറപ്പുവരുത്തുക.</string>
+    <string name="blood_banks_empty">വിവരങ്ങളൊന്നും കണ്ടെത്തിയില്ല</string>
+    <string name="blood_banks_no_browser">e-RaktKosh തുറക്കാൻ ബ്രൗസർ ആപ്പ് കണ്ടെത്തിയില്ല.</string>
+    <string name="donor_empty_contact_bank">ദാതാക്കളെ കണ്ടെത്തിയില്ല. ബ്ലഡ് ബാങ്കുമായി ബന്ധപ്പെടുക</string>
+    <string name="call">വിളിക്കുക</string>
+    <string name="directions">വഴികൾ</string>
+    <string name="filter_all">എല്ലാം</string>
+    <string name="filter_blood_bank">ബ്ലഡ് ബാങ്ക്</string>
+    <string name="filter_hospital">ആശുപത്രി</string>
+    <string name="filter_helpline">ഹെൽപ്പ്‌ലൈൻ</string>
+
+    <!-- Email Verification -->
+    <string name="verify_email_title">ഇമെയിൽ സ്ഥിരീകരിക്കുക</string>
+    <string name="verify_email_body">%1$s ലേക്ക് സ്ഥിരീകരണ ലിങ്ക് അയച്ചിട്ടുണ്ട്. അത് തുറന്ന്, തിരികെ വന്ന് താഴെ ടാപ്പ് ചെയ്യുക.</string>
+    <string name="verify_email_spam_hint">ഇമെയിൽ കാണുന്നില്ലെങ്കിൽ സ്പാം അല്ലെങ്കിൽ ജങ്ക് ഫോൾഡർ പരിശോധിക്കുക.</string>
+    <string name="btn_i_have_verified">ഞാൻ സ്ഥിരീകരിച്ചു</string>
+    <string name="btn_resend_email">ഇമെയിൽ വീണ്ടും അയയ്ക്കുക</string>
+    <string name="btn_resend_cooldown">%1$d സെക്കൻഡിൽ വീണ്ടും അയയ്ക്കാം</string>
+    <string name="btn_logout">ലോഗ് ഔട്ട്</string>
+    <string name="verify_not_yet">ഇതുവരെ സ്ഥിരീകരിച്ചിട്ടില്ല. ദയവായി ആദ്യം ഇമെയിലിലെ ലിങ്കിൽ ക്ലിക്ക് ചെയ്യുക.</string>
+    <string name="verify_success">ഇമെയിൽ സ്ഥിരീകരിച്ചു! LifeLink ലേക്ക് സ്വാഗതം.</string>
+    <string name="verify_sent">സ്ഥിരീകരണ ഇമെയിൽ അയച്ചു. ഇൻബോക്സ് പരിശോധിക്കുക.</string>
+    <string name="verify_required_message">ദയവായി ആദ്യം നിങ്ങളുടെ ഇമെയിൽ സ്ഥിരീകരിക്കുക</string>
+    <string name="verify_now">ഇമെയിൽ സ്ഥിരീകരിക്കുക</string>
+
+    <!-- Delete Account -->
+    <string name="btn_delete_account">എന്റെ അക്കൗണ്ട് ഇല്ലാതാക്കുക</string>
+    <string name="delete_account_title">അക്കൗണ്ട് ഇല്ലാതാക്കുക</string>
+    <string name="delete_account_confirm_message">ഇത് നിങ്ങളുടെ പ്രൊഫൈൽ, ദാന ചരിത്രം, സ്വകാര്യ വിവരങ്ങൾ എന്നിവ സ്ഥിരമായി ഇല്ലാതാക്കുകയും തുറന്ന അഭ്യർത്ഥനകൾ റദ്ദാക്കുകയും ചെയ്യും. ഇത് തിരിച്ചെടുക്കാനാവില്ല.</string>
+    <string name="delete_account_password_hint">സ്ഥിരീകരിക്കാൻ പാസ്‌വേഡ് നൽകുക</string>
+    <string name="delete_account_password_required">ദയവായി പാസ്‌വേഡ് നൽകുക.</string>
+    <string name="delete_account_btn_confirm">സ്ഥിരമായി ഇല്ലാതാക്കുക</string>
+    <string name="delete_account_success">നിങ്ങളുടെ അക്കൗണ്ട് ഇല്ലാതാക്കി.</string>
+    <string name="cancel">റദ്ദാക്കുക</string>
+
+    <!-- Offline / Network -->
+    <string name="error_no_internet_action">ഈ പ്രവർത്തനത്തിന് ഇന്റർനെറ്റ് കണക്ഷൻ ആവശ്യമാണ്</string>
+    <string name="retry">വീണ്ടും ശ്രമിക്കുക</string>
+
+    <!-- Home -->
+    <string name="home_welcome_name">സ്വാഗതം, %1$s</string>
+    <string name="home_welcome_default">സ്വാഗതം</string>
+    <string name="home_search_area_label">തിരയൽ സ്ഥലം</string>
+    <string name="home_select_area">സ്ഥലം തിരഞ്ഞെടുക്കുക</string>
+    <string name="home_change_area">മാറ്റുക</string>
+    <string name="blood_banks_near_location">%1$s സമീപമുള്ള ബ്ലഡ് ബാങ്കുകൾ</string>
+    <string name="blood_banks_find_nearby_maps">അടുത്തുള്ള ബ്ലഡ് ബാങ്കുകൾ കണ്ടെത്തുക</string>
+    <string name="blood_banks_find_nearby_maps_sub">നിങ്ങളുടെ കൃത്യമായ സ്ഥലത്തിന് അടുത്തുള്ള ബ്ലഡ് ബാങ്കുകൾ Maps-ൽ തുറക്കുക</string>
+
+    <!-- Phase A -->
+    <string name="donation_waiting_confirmation">നിങ്ങളുടെ ദാനം സ്ഥിരീകരിക്കാൻ %1$s നെ കാത്തിരിക്കുന്നു.</string>
+    <string name="donation_finalize_countdown">മറുപടിയില്ലെങ്കിൽ %1$d മണിക്കൂറിനുള്ളിൽ നിങ്ങൾക്ക് പൂർത്തിയാക്കാം.</string>
+    <string name="btn_self_confirm_donation">സ്ഥിരീകരണമില്ലാതെ പൂർത്തിയാക്കുക</string>
+    <string name="self_confirm_dialog_title">ദാനം പൂർത്തിയാക്കണോ?</string>
+    <string name="self_confirm_dialog_message">ഈ ദാനം റിപ്പോർട്ട് ചെയ്തിട്ട് 72 മണിക്കൂറിലധികമായി. ചരിത്രത്തിൽ രേഖപ്പെടുത്താൻ ഇപ്പോൾ പൂർത്തിയാക്കണോ?</string>
+    <string name="requester_confirm_question">%1$s രക്തം ദാനം ചെയ്തതായി പറയുന്നു. ഇത് നടന്നോ?</string>
+    <string name="btn_yes_confirm">അതെ, സ്ഥിരീകരിക്കുക</string>
+    <string name="btn_no_did_not_happen">ഇല്ല, നടന്നില്ല</string>
+    <string name="confirm_donation_dialog_title">ദാനം സ്ഥിരീകരിക്കണോ?</string>
+    <string name="confirm_donation_dialog_message">സ്ഥിരീകരിക്കുന്നത് ഈ അഭ്യർത്ഥന പൂർണ്ണമാക്കുകയും ദാതാവിന് ക്രെഡിറ്റ് നൽകുകയും ചെയ്യും.</string>
+    <string name="dispute_donation_dialog_title">ദാനം നടന്നില്ലേ?</string>
+    <string name="dispute_donation_dialog_message">ഇത് അഭ്യർത്ഥന വീണ്ടും സ്വീകരിച്ച നിലയിലേക്ക് മാറ്റും.</string>
+    <string name="report_donation_dialog_title">ദാനം റിപ്പോർട്ട് ചെയ്യണോ?</string>
+    <string name="report_donation_dialog_message">നിങ്ങൾ ദാനം ചെയ്തതായി സ്ഥിരീകരിക്കാൻ അഭ്യർത്ഥകനോട് ആവശ്യപ്പെടും. സ്ഥിരീകരിച്ച ശേഷമേ ഇടവേളയും ബാഡ്ജും ആരംഭിക്കൂ.</string>
+    <string name="timeline_title">അഭ്യർത്ഥന ടൈംലൈൻ</string>
+    <string name="timeline_self_confirmed">സ്വയം സ്ഥിരീകരിച്ചത്</string>
+    <string name="home_summary_title">അടുത്തുള്ള അഭ്യർത്ഥനകളുടെ സംഗ്രഹം</string>
+    <string name="home_summary_matching_format">%2$d കി.മീ ഉള്ളിൽ %1$d തുറന്ന അഭ്യർത്ഥന(കൾ) നിങ്ങൾക്ക് അനുയോജ്യമാണ്</string>
+    <string name="home_summary_no_matching">%1$d കി.മീ ഉള്ളിൽ അനുയോജ്യമായ അഭ്യർത്ഥനകളില്ല</string>
+    <string name="home_summary_no_location">അടുത്തുള്ള അഭ്യർത്ഥനകൾ കാണാൻ നിങ്ങളുടെ സ്ഥലം ചേർക്കുക</string>
+    <string name="home_summary_eligible">രക്തദാനത്തിന് യോഗ്യനാണ്</string>
+    <string name="home_summary_cooldown_format">%1$s ന് നിങ്ങൾക്ക് വീണ്ടും ദാനം ചെയ്യാം</string>
+    <string name="home_summary_tap_hint">എല്ലാ അഭ്യർത്ഥനകളും കാണാൻ ടാപ്പ് ചെയ്യുക</string>
+    <string name="btn_need_blood_now">ഇപ്പോൾ രക്തം വേണം</string>
+    <string name="need_blood_pick_group_title">ഏത് രക്ത ഗ്രൂപ്പാണ് വേണ്ടത്?</string>
+
+    <!-- Phase B -->
+    <string name="alerts_channel_name">അനുയോജ്യമായ രക്ത അഭ്യർത്ഥനകൾ</string>
+    <string name="alerts_channel_desc">നിങ്ങളുടെ പ്രദേശത്തിന് സമീപമുള്ള രക്ത അഭ്യർത്ഥനകൾക്കായുള്ള ആനുകാലിക പ്രാദേശിക അലേർട്ടുകൾ</string>
+    <string name="alerts_switch_title">അടുത്തുള്ള അഭ്യർത്ഥന അലേർട്ടുകൾ</string>
+    <string name="alerts_switch_summary">ഇന്റർനെറ്റ് ഉള്ളപ്പോൾ ഏകദേശം 30 മിനിറ്റിലൊരിക്കൽ പരിശോധിക്കും. ഫോണിന്റെ ബാറ്ററി ക്രമീകരണങ്ങൾ കാരണം അലേർട്ടുകൾ വൈകിയേക്കാം.</string>
+    <string name="alerts_permission_rationale_title">അറിയിപ്പുകൾ അനുവദിക്കുക</string>
+    <string name="alerts_permission_rationale_body">അടുത്ത് അനുയോജ്യമായ രക്ത അഭ്യർത്ഥന കണ്ടെത്തുമ്പോൾ അറിയിക്കാൻ LifeLink ന് അനുമതി ആവശ്യമാണ്.</string>
+    <string name="alerts_permission_settings_body">അറിയിപ്പ് അനുമതി നിരസിച്ചു. LifeLink നായി അറിയിപ്പുകൾ ഓണാക്കാൻ ആപ്പ് ക്രമീകരണങ്ങൾ തുറക്കുക.</string>
+    <string name="alerts_open_settings">ആപ്പ് ക്രമീകരണങ്ങൾ</string>
+    <string name="alerts_enabled_toast">അടുത്തുള്ള അഭ്യർത്ഥന അലേർട്ടുകൾ ഓണാക്കി</string>
+    <string name="alerts_disabled_toast">അടുത്തുള്ള അഭ്യർത്ഥന അലേർട്ടുകൾ ഓഫാക്കി</string>
+    <string name="alerts_notification_title_one">നിങ്ങളുടെ അടുത്ത് 1 പുതിയ രക്ത അഭ്യർത്ഥന</string>
+    <string name="alerts_notification_title_many">നിങ്ങളുടെ അടുത്ത് %1$d പുതിയ രക്ത അഭ്യർത്ഥനകൾ</string>
+
+    <!-- Phase C -->
+    <string name="admin_menu_review_reports">അഡ്മിൻ: റിപ്പോർട്ടുകൾ അവലോകനം ചെയ്യുക</string>
+    <string name="admin_reports_title">റിപ്പോർട്ടുകൾ അവലോകനം ചെയ്യുക</string>
+    <string name="admin_filter_open">തുറന്നത്</string>
+    <string name="admin_filter_reviewed">അവലോകനം ചെയ്തത്</string>
+    <string name="admin_btn_view_target">ലക്ഷ്യം കാണുക</string>
+    <string name="admin_btn_mark_reviewed">അവലോകനം ചെയ്തതായി അടയാളപ്പെടുത്തുക</string>
+    <string name="admin_reports_empty">ഈ വിഭാഗത്തിൽ റിപ്പോർട്ടുകളില്ല.</string>
+    <string name="admin_report_marked_reviewed">റിപ്പോർട്ട് അവലോകനം ചെയ്തതായി അടയാളപ്പെടുത്തി.</string>
+    <string name="admin_report_missing_target">ഈ റിപ്പോർട്ടിൽ ടാർഗെറ്റ് ID ഇല്ല.</string>
+    <string name="admin_limitation_note">കുറിപ്പ്: ആപ്പിനുള്ളിൽ നിന്ന് അക്കൗണ്ടുകൾ ഇല്ലാതാക്കാനാവില്ല. നീക്കം ചെയ്യാൻ Firebase Console ഉപയോഗിക്കുക.</string>
+
+    <!-- Phase D1 -->
+    <string name="btn_share_certificate">സർട്ടിഫിക്കറ്റ് പങ്കിടുക</string>
+    <string name="cert_title">അഭിനന്ദന പത്രം</string>
+    <string name="cert_presented_to">അഭിമാനപൂർവ്വം സമർപ്പിക്കുന്നു</string>
+    <string name="cert_body_line1">ഉദാരമായി രക്തം ദാനം ചെയ്ത് ഒരു ജീവൻ രക്ഷിക്കാൻ സഹായിച്ചതിന്.</string>
+    <string name="cert_hospital_line">ആശുപത്രി: %1$s</string>
+    <string name="cert_date_line">തീയതി: %1$s</string>
+    <string name="cert_self_recorded_note">സ്വയം രേഖപ്പെടുത്തിയ നന്ദി സർട്ടിഫിക്കറ്റ്. ഔദ്യോഗിക മെഡിക്കൽ രേഖയല്ല.</string>
+    <string name="cert_share_no_app">ഈ സർട്ടിഫിക്കറ്റ് പങ്കിടാൻ ആപ്പ് കണ്ടെത്തിയില്ല.</string>
+    <string name="cert_share_error">സർട്ടിഫിക്കറ്റ് സൃഷ്ടിക്കാനായില്ല. വീണ്ടും ശ്രമിക്കുക.</string>
+
+    <!-- Phase D2 -->
+    <string name="settings_language_title">ഭാഷ</string>
+    <string name="settings_language_subtitle">നിങ്ങളുടെ ഇഷ്ടപ്പെട്ട ആപ്പ് ഭാഷ തിരഞ്ഞെടുക്കുക</string>
+    <string name="lang_system">സിസ്റ്റം ഡിഫോൾട്ട്</string>
+    <string name="lang_english">English</string>
+    <string name="lang_kannada">ಕನ್ನಡ (Kannada)</string>
+    <string name="lang_hindi">हिन्दी (Hindi)</string>
+    <string name="lang_telugu">తెలుగు (Telugu)</string>
+    <string name="lang_tamil">தமிழ் (Tamil)</string>
+    <string name="lang_malayalam">മലയാളം (Malayalam)</string>
+    <string name="lang_marathi">मराठी (Marathi)</string>
+    <string name="lang_bengali">বাংলা (Bengali)</string>
+    <string name="lang_gujarati">ગુજરાતી (Gujarati)</string>
+
+    <!-- Phase D3 -->
+    <string name="demand_insights_title">നിങ്ങളുടെ അടുത്തുള്ള രക്ത ആവശ്യകത</string>
+    <string name="demand_insights_subtitle">നിങ്ങളുടെ സ്ഥലത്തിന്റെ 25 കി.മീ ചുറ്റളവിൽ കഴിഞ്ഞ 30 ദിവസം</string>
+    <string name="demand_no_location">അടുത്തുള്ള രക്ത ആവശ്യകത കാണാൻ പ്രൊഫൈലിൽ സ്ഥലം ചേർക്കുക.</string>
+    <string name="demand_set_location_btn">പ്രൊഫൈലിലേക്ക് പോകുക</string>
+    <string name="demand_empty">കഴിഞ്ഞ 30 ദിവസത്തിൽ നിങ്ങളുടെ അടുത്ത് അഭ്യർത്ഥനകളൊന്നും രേഖപ്പെടുത്തിയിട്ടില്ല.</string>
+    <string name="demand_total_label">ആകെ അഭ്യർത്ഥനകൾ (30 ദിവസം)</string>
+    <string name="demand_urgent_share_label">അതീവ / അടിയന്തര വിഹിതം</string>
+    <string name="demand_by_group_title">രക്ത ഗ്രൂപ്പ് തിരിച്ചുള്ള അഭ്യർത്ഥനകൾ</string>
+    <string name="demand_disclaimer">LifeLink-ൽ പോസ്റ്റ് ചെയ്ത അഭ്യർത്ഥനകളെ മാത്രം അടിസ്ഥാനമാക്കി.</string>
+
+    <!-- Phase D4 -->
+    <string name="onboarding_skip">ഒഴിവാക്കുക</string>
+    <string name="onboarding_next">അടുത്തത്</string>
+    <string name="onboarding_get_started">തുടങ്ങുക</string>
+    <string name="onboarding_slide1_title">അടുത്തുള്ള ദാതാക്കളെ കണ്ടെത്തുക</string>
+    <string name="onboarding_slide1_body">രക്ത ഗ്രൂപ്പും ദൂരവും അനുസരിച്ച് അടുത്തുള്ള അനുയോജ്യരായ ദാതാക്കളെ നിമിഷങ്ങൾക്കകം തിരയുക.</string>
+    <string name="onboarding_slide2_title">നിങ്ങളുടെ ഫോൺ നമ്പർ സ്വകാര്യമായിരിക്കും</string>
+    <string name="onboarding_slide2_body">സ്ഥിരീകരിച്ച ദാതാവ് നിങ്ങളുടെ അഭ്യർത്ഥന സ്വീകരിക്കുന്നതുവരെ ബന്ധപ്പെടാനുള്ള വിവരങ്ങൾ മറഞ്ഞിരിക്കും.</string>
+    <string name="onboarding_slide3_title">ദാന നിയമങ്ങൾ ദാതാക്കളെ സുരക്ഷിതരാക്കുന്നു</string>
+    <string name="onboarding_slide3_body">രക്ത പൊരുത്തവും 90/120-ദിവസത്തെ ഇടവേള പരിശോധനകളും ഓരോ ദാതാവിനെയും സംരക്ഷിക്കുന്നു.</string>
+</resources>
