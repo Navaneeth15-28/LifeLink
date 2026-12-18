@@ -629,8 +629,11 @@ class FirebaseRepository {
     // =====================================================
 
     suspend fun acceptRequest(requestId: String): Result<Boolean> {
-        val uid = currentUserId ?: return Result.failure(Exception("Not logged in"))
+        val currentUser = auth.currentUser ?: return Result.failure(Exception("Not logged in"))
+        val uid = currentUser.uid
         return try {
+            // Refresh ID token so Firestore rules see the latest email_verified claim.
+            currentUser.getIdToken(true).await()
             val reqRef = requestDoc(requestId)
             val donorRef = userDoc(uid)
             val donorPhoneRef = userContactDoc(uid)

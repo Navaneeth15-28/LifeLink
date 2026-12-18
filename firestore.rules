@@ -132,7 +132,7 @@ service cloud.firestore {
 
       // Donor's phone: written on Accept by verified donor, deleted on Withdraw, read only by requester or accepted donor.
       match /private/donorContact {
-        allow create: if verified()
+        allow create, update: if verified()
           && getAfter(/databases/$(database)/documents/requests/$(requestId)).data.acceptedBy == request.auth.uid
           && getAfter(/databases/$(database)/documents/requests/$(requestId)).data.status == 'Accepted';
         allow read: if signedIn() && (
