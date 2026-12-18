@@ -908,8 +908,10 @@ class FirebaseRepository {
      * Uses `donations/{requestId}` as document ID so a donation can never be counted twice.
      */
     suspend fun syncConfirmedDonations(): Result<Int> {
-        val uid = currentUserId ?: return Result.failure(Exception("Not logged in"))
+        val currentUser = auth.currentUser ?: return Result.failure(Exception("Not logged in"))
+        val uid = currentUser.uid
         return try {
+            currentUser.getIdToken(true).await()
             val fulfilledSnap = db.collection("requests")
                 .whereEqualTo("acceptedBy", uid)
                 .whereEqualTo("status", Constants.STATUS_FULFILLED)
@@ -917,6 +919,15 @@ class FirebaseRepository {
                 .await()
 
             if (fulfilledSnap.isEmpty) return Result.success(0)
+
+            // Query existing donations by donorId instead of get() on potentially non-existent docs,
+            // because Firestore rules reject single-doc get() when resource == null.
+            val existingIds = db.collection("donations")
+                .whereEqualTo("donorId", uid)
+                .get()
+                .await()
+                .documents
+                .mapTo(mutableSetOf()) { it.id }
 
             val userSnap = userDoc(uid).get().await()
             var latestRecordedDate = userSnap.getLong("lastDonationDate") ?: 0L
@@ -928,9 +939,8 @@ class FirebaseRepository {
                     doc.toObject(BloodRequest::class.java)?.copy(requestId = doc.id)
                 }.getOrNull() ?: continue
 
+                if (req.requestId in existingIds) continue
                 val donationRef = db.collection("donations").document(req.requestId)
-                val existingDonation = donationRef.get().await()
-                if (existingDonation.exists()) continue
 
                 val rawDate = when {
                     req.donatedAt > 0L -> req.donatedAt

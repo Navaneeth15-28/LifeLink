@@ -79,6 +79,7 @@ class ProfileViewModel : ViewModel() {
     fun loadMyDonations() {
         viewModelScope.launch {
             _isLoading.value = true
+            repository.syncConfirmedDonations()
             _donations.value = repository.getMyDonations()
             _isLoading.value = false
         }
